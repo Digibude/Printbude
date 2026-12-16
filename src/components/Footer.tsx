@@ -38,6 +38,10 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10 text-xs text-white/50 py-5 text-center">
         Alle Preise zzgl. MwSt., sofern nicht anders angegeben. © {new Date().getFullYear()} Printbude
+        <span className="mx-2">·</span>
+        Ein Projekt von{" "}
+        <a href="https://digital-bude.de" className="text-white/80 underline underline-offset-2 hover:text-white">digitalbude</a>
+        , Agentur für Social Media, Web und Employer Branding
       </div>
     </footer>
   );
