@@ -30,7 +30,7 @@ export function reminderHtml(firstName: string, lines: ReminderLine[], unsubscri
 <tr><td style="padding:12px 32px 8px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${rows}</table></td></tr>
 <tr><td style="padding:8px 32px 28px"><p style="margin:0;font:13px/1.6 Arial,sans-serif;color:#6b645c">Etwas ändern? Menge, Papier oder Gestaltung passt Du einfach im Warenkorb an. Fragen? Antworte einfach auf diese Mail.</p></td></tr>
 </table>
-<p style="margin:18px 0 0;font:12px/1.6 Arial,sans-serif;color:#6b645c;max-width:560px">Du bekommst diese Mail, weil Du bei Printbude bestellt hast. Keine Erinnerungen mehr? <a href="${unsubscribeUrl}" style="color:#6b645c">Hier abmelden</a>.<br>Printbude · [Anschrift laut Impressum]</p>
+<p style="margin:18px 0 0;font:12px/1.6 Arial,sans-serif;color:#6b645c;max-width:560px">Du bekommst diese Mail, weil Du bei Printbude bestellt hast. Keine Erinnerungen mehr? <a href="${unsubscribeUrl}" style="color:#6b645c">Hier abmelden</a>.<br>digitalbude · Obere Schmiedgasse 26 · 90403 Nürnberg</p>
 </td></tr></table></body></html>`;
 }
 

@@ -22,7 +22,8 @@ export async function sendBrevo(mail: BrevoMail): Promise<{ ok: true; messageId?
   }
   const templateId = Number(process.env.BREVO_REMINDER_TEMPLATE_ID || 0);
   const body = {
-    sender: { email: process.env.BREVO_SENDER_EMAIL || "shop@printbude.de", name: process.env.BREVO_SENDER_NAME || "Printbude" },
+    // Mit Template: Absender und Betreff kommen aus Brevo (dort gepflegt und verifiziert)
+    ...(templateId ? {} : { sender: { email: process.env.BREVO_SENDER_EMAIL || "shop@printbude.de", name: process.env.BREVO_SENDER_NAME || "Printbude" } }),
     to: [mail.to],
     tags: mail.tags,
     headers: mail.headers,

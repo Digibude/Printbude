@@ -35,3 +35,9 @@ Onlinedruckerei mit eigener Produktion und Gestaltungsservice. Next.js 15, Prism
 - Rechtsgrundlage § 7 Abs. 3 UWG: Hinweis an der Kasse + Abmeldelink in jeder Mail + One-Click-Abmeldung (RFC 8058).
 - Env: BREVO_API_KEY, BREVO_SENDER_EMAIL/NAME, optional BREVO_REMINDER_TEMPLATE_ID (Params: FIRSTNAME, ITEMS[], UNSUBSCRIBE_URL), CRON_SECRET.
 - Dashboard: /admin/erinnerungen
+
+### Brevo-Template (Code-Editor)
+- HTML: `brevo/nachbestell-erinnerung.html`, Beispieldaten: `brevo/beispiel-payload.json` (und `-leer.json` für den Testversand ohne Daten)
+- Variablen: FIRSTNAME, UNSUBSCRIBE_URL, ITEMS[] { name, quantityLabel, config, price, url, dataReady }
+- Abmeldung bewusst über den Shop-Link (UNSUBSCRIBE_URL), nicht über {{ unsubscribe }}: nur so kennt der Shop die Abmeldung.
+- Mit BREVO_REMINDER_TEMPLATE_ID gesetzt kommen Absender und Betreff aus dem Template.

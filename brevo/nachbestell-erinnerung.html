@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bald leer? In einem Klick nachbestellen</title>
+<style>body{margin:0;padding:0;-webkit-text-size-adjust:100%}img{border:0}@media only screen and (max-width:620px){.container{width:100%!important}.px{padding-left:20px!important;padding-right:20px!important}}</style>
+</head>
+<body style="margin:0;padding:0;background-color:#F6F3EE;">
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">Wir haben alles gespeichert: Produkt, Papier und Druckdaten. Ein Klick genügt.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F6F3EE;">
+<tr><td align="center" style="padding:32px 16px 32px 16px;">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#FFFFFF;border-radius:16px;">
+<tr><td class="px" style="padding:32px 40px 8px 40px;">
+<p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:22px;font-weight:bold;line-height:1.2;color:#14110F;">printbude</p>
+</td></tr>
+<tr><td class="px" style="padding:16px 40px 8px 40px;">
+<h1 style="margin:0 0 16px;font-family:Arial,Helvetica,sans-serif;font-size:28px;font-weight:bold;line-height:1.2;color:#14110F;">Bald leer? Wir haben alles gespeichert.</h1>
+<p style="margin:0 0 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#14110F;">{% if params.FIRSTNAME %}Hallo {{ params.FIRSTNAME }},{% else %}Hallo,{% endif %} Deine letzte Bestellung ist eine Weile her. Falls der Vorrat zur Neige geht: Produkt, Papier und Veredelung sind bei uns hinterlegt. Ein Klick, und es geht in die Produktion.</p>
+</td></tr>
+{% for item in params.ITEMS %}<tr><td class="px" style="padding:8px 40px 16px 40px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #E4DFD6;">
+<tr><td style="padding:20px 0 0 0;">
+<p style="margin:0 0 6px;font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;line-height:1.3;color:#14110F;">{{ item.quantityLabel }}{{ item.name }}</p>
+<p style="margin:0 0 6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.5;color:#6B645C;">{{ item.config }}</p>
+{% if item.dataReady %}<p style="margin:0 0 6px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.5;color:#1F7A3A;">&#10003; Deine geprüften Druckdaten liegen bereit</p>{% endif %}
+<p style="margin:0 0 14px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.5;color:#14110F;">Heute: <strong>{{ item.price }}</strong> netto</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td align="center" bgcolor="#E5007D" style="background-color:#E5007D;border-radius:999px;padding:12px 24px 12px 24px;"><a href="{{ item.url }}" style="font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;color:#FFFFFF;text-decoration:none;display:inline-block;">Jetzt nachbestellen</a></td>
+</tr></table>
+</td></tr>
+</table>
+</td></tr>{% empty %}<tr><td class="px" style="padding:8px 40px 16px 40px;">
+<p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#14110F;">Alle Deine Aufträge findest Du in Deinem Printbude-Kundenkonto.</p>
+</td></tr>{% endfor %}
+<tr><td class="px" style="padding:16px 40px 32px 40px;">
+<p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.6;color:#6B645C;">Etwas ändern? Menge, Papier oder Gestaltung passt Du einfach im Warenkorb an. Fragen? Antworte einfach auf diese Mail.</p>
+</td></tr>
+</table>
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;">
+<tr><td class="px" style="padding:24px 40px 0px 40px;text-align:center;">
+<p style="margin:0 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#555555;text-align:center;">Du bekommst diese Mail, weil Du bei Printbude bestellt hast.{% if params.UNSUBSCRIBE_URL %} Keine Erinnerungen mehr? <a href="{{ params.UNSUBSCRIBE_URL }}" style="text-decoration:none;"><span style="color:#555555;text-decoration:underline;">Hier abmelden</span></a>.{% endif %}</p>
+<p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#555555;text-align:center;">digitalbude · Obere Schmiedgasse 26 · 90403 Nürnberg</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

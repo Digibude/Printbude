@@ -1,7 +1,7 @@
 import { createHash, randomBytes } from "crypto";
 import { db } from "./db";
 import { getProduct, products } from "@/catalog/products";
-import { itemNet, validateConfig } from "@/catalog/pricing";
+import { euro, itemNet, validateConfig } from "@/catalog/pricing";
 import type { ProductConfig } from "@/catalog/types";
 import { isOptedOut, unsubscribeParams } from "./optout";
 import { sendBrevo } from "./brevo";
@@ -86,7 +86,19 @@ export async function runReminders({ dryRun = false, now = new Date() } = {}): P
       subject: reminderSubject(lines),
       html: reminderHtml(firstName, lines, unsub),
       text: reminderText(firstName, lines, unsub),
-      params: { FIRSTNAME: firstName, ITEMS: lines, UNSUBSCRIBE_URL: unsub },
+      // Variablen exakt wie im Brevo-Template abgestimmt (brevo/beispiel-payload.json)
+      params: {
+        FIRSTNAME: firstName,
+        UNSUBSCRIBE_URL: unsub,
+        ITEMS: lines.map((l) => ({
+          name: l.name,
+          quantityLabel: l.quantity > 1 ? `${l.quantity.toLocaleString("de-DE")} × ` : "",
+          config: l.config,
+          price: euro(l.priceNow),
+          url: l.url,
+          dataReady: l.dataReady,
+        })),
+      },
       tags: ["nachbestell-erinnerung"],
       // One-Click-Abmeldung (RFC 8058), Pflicht für Gmail/Yahoo
       headers: { "List-Unsubscribe": `<${site}/api/abmelden?${unsubscribeParams(email)}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
