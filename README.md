@@ -20,3 +20,10 @@ Onlinedruckerei mit eigener Produktion und Gestaltungsservice. Next.js 15, Prism
 - Online-Zahlung: MOLLIE_API_KEY setzen (Webhook: /api/mollie/webhook)
 - E-Mail: SMTP_* setzen, sonst landen Mails im Server-Log
 - Rechtstexte (Impressum, AGB, Datenschutz, Widerruf) sind Platzhalter!
+
+## Kundenkonto & Nachbestellung
+- Login per Magic Link (`/konto/anmelden`), kein Passwort. Link 30 Min. gültig, einmalig, max. 3 Links / 15 Min.
+- Aufträge werden über die E-Mail verknüpft: frühere Gastbestellungen erscheinen automatisch im Konto.
+- "Nochmal bestellen" übernimmt Konfiguration und Druckdaten. Bereits geprüfte Daten überspringen den Datencheck.
+- Datenübernahme nur, wenn: Kunde eingeloggt, Ursprungsauftrag gehört ihm, Produkt und Optionen identisch.
+- Preise werden immer zum aktuellen Stand berechnet (Konto zeigt "damals / heute").

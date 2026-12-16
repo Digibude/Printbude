@@ -2,12 +2,13 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import type { ProductConfig } from "@/catalog/types";
 
-export type CartItem = { id: string; slug: string; config: ProductConfig; note?: string };
+export type CartItem = { id: string; slug: string; config: ProductConfig; reuseItemId?: string; reuseLabel?: string };
+type Extra = { reuseItemId?: string; reuseLabel?: string };
 
 type Ctx = {
   items: CartItem[];
   ready: boolean;
-  add: (slug: string, config: ProductConfig) => void;
+  add: (slug: string, config: ProductConfig, extra?: Extra) => void;
   remove: (id: string) => void;
   clear: () => void;
 };
@@ -36,7 +37,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       value={{
         items,
         ready,
-        add: (slug, config) => setItems((s) => [...s, { id: crypto.randomUUID(), slug, config }]),
+        add: (slug, config, extra) => setItems((s) => [...s, { id: crypto.randomUUID(), slug, config, ...extra }]),
         remove: (id) => setItems((s) => s.filter((i) => i.id !== id)),
         clear: () => setItems([]),
       }}

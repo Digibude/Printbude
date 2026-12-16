@@ -21,6 +21,9 @@ export async function POST(req: Request) {
   if (["IN_PRODUKTION", "VERSANDT", "ABGESCHLOSSEN", "STORNIERT"].includes(order.status))
     return NextResponse.json({ error: "Für diesen Auftrag sind keine Uploads mehr möglich." }, { status: 409 });
 
+  if (item.dataStatus === "GEPRUEFT")
+    return NextResponse.json({ error: "Die Druckdaten sind bereits freigegeben. Für Änderungen melde Dich bitte bei uns." }, { status: 409 });
+
   const ext = path.extname(file.name).toLowerCase();
   if (!ALLOWED_EXT.includes(ext)) return NextResponse.json({ error: `Dateityp ${ext || "?"} nicht erlaubt. Am besten PDF/X.` }, { status: 400 });
   if (file.size > MAX_UPLOAD_BYTES) return NextResponse.json({ error: "Datei größer als 100 MB" }, { status: 400 });

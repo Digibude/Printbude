@@ -13,8 +13,8 @@ export function Header() {
           <span className="hidden md:inline">Versandkostenfrei ab 100 € netto</span>
         </div>
       </div>
-      <div className="mx-auto max-w-7xl px-4 h-16 flex items-center gap-8">
-        <Link href="/" aria-label="Printbude Startseite"><Logo /></Link>
+      <div className="mx-auto max-w-7xl px-4 h-16 flex items-center gap-4 lg:gap-8">
+        <Link href="/" aria-label="Printbude Startseite"><Logo className="!text-xl sm:!text-2xl" /></Link>
         <nav className="hidden lg:flex gap-6 text-sm font-semibold">
           {categories.map((c) => (
             <Link key={c.id} href={`/kategorie/${c.id}`} className="hover:text-magenta">
@@ -23,8 +23,9 @@ export function Header() {
           ))}
           <Link href="/gestaltung" className="hover:text-magenta">Gestaltungsservice</Link>
         </nav>
-        <div className="ml-auto flex items-center gap-3">
-          <Link href="/sortiment" className="lg:hidden text-sm font-semibold">Sortiment</Link>
+        <div className="ml-auto flex items-center gap-3 sm:gap-4">
+          <Link href="/sortiment" className="lg:hidden text-sm font-semibold hidden sm:inline">Sortiment</Link>
+          <Link href="/konto" className="text-sm font-semibold hover:text-magenta whitespace-nowrap"><span className="sm:hidden">Konto</span><span className="hidden sm:inline">Mein Konto</span></Link>
           <CartButton />
         </div>
       </div>

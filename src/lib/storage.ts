@@ -1,4 +1,4 @@
-import { mkdir, writeFile, readFile } from "fs/promises";
+import { mkdir, writeFile, readFile, copyFile } from "fs/promises";
 import path from "path";
 import { randomBytes } from "crypto";
 
@@ -23,4 +23,12 @@ export async function saveFile(orderId: string, originalName: string, data: Buff
 export async function readStoredFile(orderId: string, stored: string) {
   const p = path.join(root, orderId, path.basename(stored));
   return readFile(p);
+}
+
+export async function copyStoredFile(fromOrderId: string, stored: string, toOrderId: string) {
+  const dir = path.join(root, toOrderId);
+  await mkdir(dir, { recursive: true });
+  const target = `${randomBytes(8).toString("hex")}-${stored.replace(/^[0-9a-f]{16}-/, "")}`;
+  await copyFile(path.join(root, fromOrderId, path.basename(stored)), path.join(dir, target));
+  return target;
 }

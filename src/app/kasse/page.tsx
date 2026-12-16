@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useCart } from "@/components/CartContext";
 import { cartLines, cartTotals } from "@/components/CartSummary";
@@ -12,8 +12,29 @@ export default function Checkout() {
   const [b2b, setB2b] = useState(false);
   const [altShip, setAltShip] = useState(false);
   const [payment, setPayment] = useState("VORKASSE");
+  const [me, setMe] = useState<Record<string, string | null> | null | undefined>(undefined);
+  const formRef = useRef<HTMLFormElement>(null);
   const lines = cartLines(items);
   const t = cartTotals(items);
+
+  // Eingeloggt? Dann Stammdaten einsetzen
+  useEffect(() => {
+    fetch("/api/konto/me").then((r) => r.json()).then(({ customer }) => {
+      setMe(customer);
+      if (!customer) return;
+      if (customer.company) setB2b(true);
+      setTimeout(() => {
+        const f = formRef.current; if (!f) return;
+        for (const [k, v] of Object.entries(customer)) {
+          const el = f.elements.namedItem(k) as HTMLInputElement | null;
+          if (el && v && !el.value) el.value = String(v);
+        }
+        const em = f.elements.namedItem("email") as HTMLInputElement | null;
+        if (em) em.readOnly = true;
+      }, 0);
+    }).catch(() => setMe(null));
+  }, []);
+  const hasReuse = items.some((i) => i.reuseItemId);
 
   if (ready && lines.length === 0)
     return <div className="mx-auto max-w-3xl px-4 py-24 text-center"><p>Dein Warenkorb ist leer.</p><Link className="btn btn-primary mt-6" href="/sortiment">Zum Sortiment</Link></div>;
@@ -25,7 +46,7 @@ export default function Checkout() {
     const res = await fetch("/api/orders", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ ...f, b2b, altShip, paymentMethod: payment, items: items.map((i) => ({ slug: i.slug, config: i.config })) }),
+      body: JSON.stringify({ ...f, b2b, altShip, paymentMethod: payment, items: items.map((i) => ({ slug: i.slug, config: i.config, reuseItemId: i.reuseItemId })) }),
     });
     const data = await res.json().catch(() => ({}));
     if (!res.ok) { setError(data.error || "Da ist etwas schiefgelaufen. Bitte versuche es erneut."); setBusy(false); return; }
@@ -34,9 +55,16 @@ export default function Checkout() {
   }
 
   return (
-    <form onSubmit={submit} className="mx-auto max-w-6xl px-4 py-12 grid lg:grid-cols-[1fr_360px] gap-10 items-start">
+    <form ref={formRef} onSubmit={submit} className="mx-auto max-w-6xl px-4 py-12 grid lg:grid-cols-[1fr_360px] gap-10 items-start">
       <div className="space-y-10">
         <h1 className="text-4xl font-extrabold">Kasse</h1>
+        {me === null && (
+          <p className={`rounded-xl p-4 text-sm ${hasReuse ? "bg-yellow/40 font-semibold" : "bg-card border border-line"}`}>
+            {hasReuse ? "Damit wir Deine Druckdaten übernehmen können, melde Dich bitte an. " : "Schon einmal bestellt? "}
+            <Link href="/konto/anmelden?next=/kasse" className="underline">Jetzt anmelden</Link>{hasReuse ? "" : " und Adresse automatisch übernehmen."}
+          </p>
+        )}
+        {me && <p className="rounded-xl p-4 text-sm bg-card border border-line">Angemeldet als <b>{me.email}</b>. Deine gespeicherte Adresse ist eingesetzt.</p>}
 
         <section>
           <h2 className="text-xl font-bold mb-4">Rechnungsadresse</h2>

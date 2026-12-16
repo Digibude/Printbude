@@ -17,7 +17,7 @@ model Order {
   paymentMethod   String      // VORKASSE | RECHNUNG | MOLLIE
   paymentStatus   String      @default("OFFEN") // OFFEN | BEZAHLT | FEHLGESCHLAGEN
   molliePaymentId String?
-  email           String
+  email           String      // immer klein geschrieben, verknüpft Aufträge mit dem Kundenkonto
   phone           String?
   company         String?
   vatId           String?
@@ -42,6 +42,8 @@ model Order {
   events          OrderEvent[]
   createdAt       DateTime    @default(now())
   updatedAt       DateTime    @updatedAt
+
+  @@index([email])
 }
 
 model OrderItem {
@@ -56,6 +58,7 @@ model OrderItem {
   netPrice    Int          // Cent, gesamt für die Position
   designService Boolean    @default(false)
   dataStatus  String       @default("AUSSTEHEND") // AUSSTEHEND | HOCHGELADEN | GEPRUEFT | ABGELEHNT
+  reusedFromId String?     // Nachbestellung: Druckdaten aus dieser Position übernommen
   files       UploadFile[]
 }
 
@@ -82,4 +85,30 @@ model OrderEvent {
 model Counter {
   id    String @id
   value Int
+}
+
+model Customer {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  firstName String?
+  lastName  String?
+  company   String?
+  vatId     String?
+  street    String?
+  zip       String?
+  city      String?
+  phone     String?
+  createdAt DateTime @default(now())
+  lastLogin DateTime?
+}
+
+model LoginToken {
+  id        String    @id @default(cuid())
+  email     String
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([email, createdAt])
 }

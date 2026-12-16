@@ -35,6 +35,7 @@ export default function CartPage() {
                   <span className="font-bold whitespace-nowrap">{euro(l.net)}</span>
                 </div>
                 <p className="text-xs text-muted mt-1">{l.label}</p>
+                {l.item.reuseLabel && <p className="text-xs mt-1 text-green-800">✓ Nachbestellung: {l.item.reuseLabel} werden übernommen</p>}
                 <button onClick={() => remove(l.item.id)} className="text-xs text-muted underline mt-2 hover:text-magenta">Entfernen</button>
               </div>
             </li>

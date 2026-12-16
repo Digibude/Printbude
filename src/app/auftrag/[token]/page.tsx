@@ -63,13 +63,14 @@ export default async function OrderStatus({ params, searchParams }: { params: Pr
               <p className="font-bold">{euro(it.netPrice)}</p>
             </div>
             <p className="text-xs text-muted mt-1">{it.configLabel}</p>
+            {it.reusedFromId && <p className="text-xs mt-2 text-green-800">✓ Nachbestellung, Druckdaten aus Deinem früheren Auftrag übernommen</p>}
             <p className="text-sm mt-3">Status: <b>{it.designService ? "Gestaltung durch Printbude" : DATA_STATUS[it.dataStatus]}</b></p>
             {it.files.length > 0 && (
               <ul className="text-sm mt-2 space-y-1">
                 {it.files.map((f) => <li key={f.id}>📄 {f.originalName} <span className="text-muted">({(f.size / 1024 / 1024).toFixed(1)} MB)</span></li>)}
               </ul>
             )}
-            {!it.designService && !["IN_PRODUKTION", "VERSANDT", "ABGESCHLOSSEN", "STORNIERT"].includes(order!.status) && (
+            {!it.designService && it.dataStatus !== "GEPRUEFT" && !["IN_PRODUKTION", "VERSANDT", "ABGESCHLOSSEN", "STORNIERT"].includes(order!.status) && (
               <div className="mt-4"><Uploader token={token} itemId={it.id} /></div>
             )}
           </li>

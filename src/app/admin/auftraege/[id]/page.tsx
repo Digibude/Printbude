@@ -36,6 +36,7 @@ export default async function OrderDetail({ params }: { params: Promise<{ id: st
                 <p className="font-bold">{euro(it.netPrice)} netto</p>
               </div>
               <p className="text-sm mt-1">{it.configLabel}</p>
+              {it.reusedFromId && <p className="text-xs mt-1 inline-block rounded-full bg-cyan/15 text-cyan px-2 py-0.5 font-semibold">Nachbestellung · Daten übernommen</p>}
               <p className="text-sm mt-3">Daten: <b>{it.designService ? "Gestaltung durch Printbude" : DATA_STATUS[it.dataStatus]}</b></p>
               <ul className="mt-2 text-sm space-y-1">
                 {it.files.map((f) => (
