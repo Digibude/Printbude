@@ -1,8 +1,8 @@
 {
   "FIRSTNAME": "Anna",
-  "UNSUBSCRIBE_URL": "https://printbude.de/abmelden?e=YW5uYUBleGFtcGxlLmNvbQ&s=beispiel",
+  "UNSUBSCRIBE_URL": "https://print-bude.de/abmelden?e=YW5uYUBleGFtcGxlLmNvbQ&s=beispiel",
   "ITEMS": [
-    { "name": "Visitenkarten", "quantityLabel": "500 × ", "config": "Karton: 350 g Bilderdruck matt · Farbigkeit: beidseitig farbig (4/4) · Veredelung: ohne · Ecken: eckig", "price": "29,70 €", "url": "https://printbude.de/nachbestellen/beispiel1", "dataReady": true },
-    { "name": "Flyer", "quantityLabel": "1.000 × ", "config": "Format: DIN A5 · Papier: 135 g Bilderdruck matt · Farbigkeit: beidseitig farbig (4/4)", "price": "23,40 €", "url": "https://printbude.de/nachbestellen/beispiel2", "dataReady": false }
+    { "name": "Visitenkarten", "quantityLabel": "500 × ", "config": "Karton: 350 g Bilderdruck matt · Farbigkeit: beidseitig farbig (4/4) · Veredelung: ohne · Ecken: eckig", "price": "29,70 €", "url": "https://print-bude.de/nachbestellen/beispiel1", "dataReady": true },
+    { "name": "Flyer", "quantityLabel": "1.000 × ", "config": "Format: DIN A5 · Papier: 135 g Bilderdruck matt · Farbigkeit: beidseitig farbig (4/4)", "price": "23,40 €", "url": "https://print-bude.de/nachbestellen/beispiel2", "dataReady": false }
   ]
 }

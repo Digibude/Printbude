@@ -5,7 +5,7 @@ import { runReminders } from "@/lib/reminders";
 export const dynamic = "force-dynamic";
 
 // Täglich aufrufen, z. B. Vercel Cron oder Server-Crontab:
-// curl -H "Authorization: Bearer $CRON_SECRET" https://printbude.de/api/cron/erinnerungen
+// curl -H "Authorization: Bearer $CRON_SECRET" https://print-bude.de/api/cron/erinnerungen
 async function handle(req: Request) {
   const secret = process.env.CRON_SECRET || "";
   const given = (req.headers.get("authorization") || "").replace(/^Bearer /, "");
