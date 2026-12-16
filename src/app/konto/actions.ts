@@ -32,3 +32,11 @@ export async function saveProfile(_: unknown, form: FormData) {
   revalidatePath("/konto");
   return { ok: true };
 }
+
+export async function toggleReminders(form: FormData) {
+  const c = await currentCustomer();
+  if (!c) redirect("/konto/anmelden");
+  const { setOptOut } = await import("@/lib/optout");
+  await setOptOut(c.email, String(form.get("off")) === "1");
+  revalidatePath("/konto");
+}

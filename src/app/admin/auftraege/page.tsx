@@ -19,7 +19,10 @@ export default async function Orders({ searchParams }: { searchParams: Promise<{
     <div className="mx-auto max-w-7xl px-4 py-10">
       <div className="flex items-center justify-between">
         <h1 className="text-4xl font-extrabold">Aufträge</h1>
-        <form action={logout}><button className="text-sm underline">Abmelden</button></form>
+        <div className="flex gap-4 items-center">
+          <Link href="/admin/erinnerungen" className="text-sm font-semibold underline">Nachbestell-Erinnerungen</Link>
+          <form action={logout}><button className="text-sm underline">Abmelden</button></form>
+        </div>
       </div>
       <div className="flex flex-wrap gap-2 mt-6 text-sm">
         <Link href="/admin/auftraege" className={`rounded-full px-3 py-1 border ${!status ? "bg-ink text-white" : "border-line"}`}>Offen</Link>

@@ -143,6 +143,16 @@ export async function POST(req: Request) {
       await logEvent(order.id, "REORDER", `${it.productName}: Druckdaten aus Position ${it.reusedFromId} übernommen${r.checked ? " (bereits geprüft)" : ""}`);
     }
   }
+  // Wirkung messen: Wurde dasselbe Produkt innerhalb von 30 Tagen nach einer Erinnerung bestellt?
+  await db.reminder.updateMany({
+    where: {
+      email, status: "GESENDET", reorderedAt: null,
+      sentAt: { gt: new Date(Date.now() - 30 * 86_400_000) },
+      orderItem: { productSlug: { in: lines.map((l) => l.product.slug) } },
+    },
+    data: { reorderedAt: new Date() },
+  });
+
   // Adresse ins Konto übernehmen, falls dort noch leer
   if (customer && !customer.street) {
     await db.customer.update({ where: { id: customer.id }, data: { firstName: b.firstName, lastName: b.lastName, company: b.b2b ? b.company || null : null, vatId: b.b2b ? b.vatId || null : null, street: b.street, zip: b.zip, city: b.city, phone: b.phone || null } });

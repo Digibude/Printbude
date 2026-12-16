@@ -96,6 +96,7 @@ export default function Checkout() {
             </div>
           )}
           <p className="text-xs text-muted mt-3">Lieferung aktuell nur innerhalb Deutschlands.</p>
+          <p className="text-xs text-muted mt-2">Wir nutzen Deine E-Mail-Adresse, um Dich an Nachbestellungen ähnlicher Produkte zu erinnern. Du kannst dem jederzeit widersprechen, z. B. über den Link in jeder Mail, ohne dass Dir andere als die Übermittlungskosten nach den Basistarifen entstehen.</p>
         </section>
 
         <section>

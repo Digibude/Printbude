@@ -34,19 +34,24 @@ export async function redeemLoginToken(token: string) {
   const res = await db.loginToken.updateMany({ where: { id: t.id, usedAt: null }, data: { usedAt: new Date() } });
   if (res.count !== 1) return null;
 
-  let customer = await db.customer.findUnique({ where: { email: t.email } });
+  return startSession(t.email);
+}
+
+/** Konto anlegen (falls neu) und Session-Cookie setzen. Nur aus Server Actions / Route Handlern aufrufen. */
+export async function startSession(rawEmail: string) {
+  const email = normEmail(rawEmail);
+  let customer = await db.customer.findUnique({ where: { email } });
   if (!customer) {
     // Stammdaten aus der letzten Bestellung übernehmen
-    const last = await db.order.findFirst({ where: { email: t.email }, orderBy: { createdAt: "desc" } });
+    const last = await db.order.findFirst({ where: { email }, orderBy: { createdAt: "desc" } });
     customer = await db.customer.create({
       data: {
-        email: t.email,
+        email,
         ...(last && { firstName: last.firstName, lastName: last.lastName, company: last.company, vatId: last.vatId, street: last.street, zip: last.zip, city: last.city, phone: last.phone }),
       },
     });
   }
   await db.customer.update({ where: { id: customer.id }, data: { lastLogin: new Date() } });
-
   const exp = String(Date.now() + SESSION_DAYS * 86_400_000);
   const payload = `${customer.id}.${exp}`;
   (await cookies()).set(COOKIE, `${payload}.${sign(payload)}`, {

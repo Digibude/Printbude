@@ -61,6 +61,8 @@ export type Product = {
   /** Festpreis-Pakete (inkl. Gestaltung) */
   fixedPrice?: number;
   badge?: string;
+  /** Nach wie vielen Tagen ab Versand an Nachbestellung erinnern (leer = nie) */
+  reorderAfterDays?: number;
   /** Größter Paketversand? Dann Sperrgut-Zuschlag */
   bulky?: boolean;
 };

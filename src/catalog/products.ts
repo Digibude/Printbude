@@ -50,6 +50,7 @@ export const products: Product[] = [
   // ------------------------------------------------------------- KLASSIKER
   {
     slug: "visitenkarten",
+    reorderAfterDays: 180,
     name: "Visitenkarten",
     category: "klassiker",
     visual: "card",
@@ -89,6 +90,7 @@ export const products: Product[] = [
   },
   {
     slug: "flyer",
+    reorderAfterDays: 90,
     name: "Flyer",
     category: "klassiker",
     visual: "flyer",
@@ -121,6 +123,7 @@ export const products: Product[] = [
   },
   {
     slug: "falzflyer",
+    reorderAfterDays: 120,
     name: "Falzflyer",
     category: "klassiker",
     visual: "folded",
@@ -150,6 +153,7 @@ export const products: Product[] = [
   },
   {
     slug: "postkarten",
+    reorderAfterDays: 120,
     name: "Postkarten",
     category: "klassiker",
     visual: "postcard",
@@ -178,6 +182,7 @@ export const products: Product[] = [
   },
   {
     slug: "briefpapier",
+    reorderAfterDays: 180,
     name: "Briefpapier",
     category: "klassiker",
     visual: "letter",
@@ -212,6 +217,7 @@ export const products: Product[] = [
   },
   {
     slug: "broschueren",
+    reorderAfterDays: 365,
     name: "Broschüren",
     category: "klassiker",
     visual: "brochure",
@@ -263,6 +269,7 @@ export const products: Product[] = [
   // ------------------------------------------------------------ GROSSFORMAT
   {
     slug: "plakate",
+    reorderAfterDays: 60,
     name: "Plakate",
     category: "grossformat",
     visual: "poster",
@@ -374,6 +381,7 @@ export const products: Product[] = [
   },
   {
     slug: "aufkleber",
+    reorderAfterDays: 120,
     name: "Aufkleber",
     category: "grossformat",
     visual: "sticker",
@@ -457,6 +465,7 @@ export const products: Product[] = [
   // --------------------------------------------------------------- TEXTIL
   {
     slug: "t-shirts",
+    reorderAfterDays: 365,
     name: "T-Shirts",
     category: "textil",
     visual: "shirt",
@@ -493,6 +502,7 @@ export const products: Product[] = [
   },
   {
     slug: "hoodies",
+    reorderAfterDays: 365,
     name: "Hoodies",
     category: "textil",
     visual: "hoodie",
@@ -555,6 +565,7 @@ export const products: Product[] = [
   },
   {
     slug: "kugelschreiber",
+    reorderAfterDays: 180,
     name: "Kugelschreiber",
     category: "textil",
     visual: "pen",

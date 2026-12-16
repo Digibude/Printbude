@@ -9,12 +9,15 @@ import { ORDER_STATUS } from "@/lib/orders";
 import { ProductVisual } from "@/components/ProductVisual";
 import { ReorderButton, type ReorderLine } from "@/components/ReorderButton";
 import { ProfileForm } from "./ProfileForm";
-import { logout } from "./actions";
+import { AutoReorder } from "@/components/AutoReorder";
+import { isOptedOut } from "@/lib/optout";
+import { logout, toggleReminders } from "./actions";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Mein Konto", robots: { index: false } };
 
-export default async function Account() {
+export default async function Account({ searchParams }: { searchParams: Promise<{ nachbestellen?: string }> }) {
+  const sp = await searchParams;
   const c = await currentCustomer();
   if (!c) redirect("/konto/anmelden");
   const orders = await db.order.findMany({
@@ -44,8 +47,13 @@ export default async function Account() {
     return { o, items, lines: items.flatMap((x) => (x.line ? [x.line] : [])) };
   });
 
+  const autoLine = sp.nachbestellen ? view.flatMap((v) => v.items).find((x) => x.it.id === sp.nachbestellen)?.line : null;
+  const optedOut = await isOptedOut(c.email);
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
+      {autoLine && <div className="mb-6"><AutoReorder line={autoLine} /></div>}
+      {sp.nachbestellen && !autoLine && <p className="mb-6 rounded-xl bg-yellow/40 p-4 text-sm">Dieses Produkt hat sich inzwischen geändert. Bitte konfiguriere es neu, Deine Aufträge findest Du unten.</p>}
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-sm text-muted">Mein Printbude</p>
@@ -107,6 +115,12 @@ export default async function Account() {
         <aside className="rounded-2xl bg-card border border-line p-6 lg:sticky lg:top-28">
           <h2 className="text-xl font-extrabold mb-1">Rechnungsadresse</h2>
           <p className="text-sm text-muted mb-5">Wird an der Kasse automatisch eingesetzt.</p>
+          <form action={toggleReminders} className="mb-6 rounded-xl bg-paper p-4 text-sm">
+            <input type="hidden" name="off" value={optedOut ? "0" : "1"} />
+            <p className="font-semibold">Nachbestell-Erinnerungen: {optedOut ? "aus" : "an"}</p>
+            <p className="text-muted text-xs mt-1">Wir melden uns, wenn Dein Vorrat zur Neige gehen könnte. Etwa 2 bis 4 Mails im Jahr.</p>
+            <button className="underline text-xs mt-2">{optedOut ? "Wieder einschalten" : "Ausschalten"}</button>
+          </form>
           <ProfileForm c={{ company: c.company, vatId: c.vatId, firstName: c.firstName, lastName: c.lastName, street: c.street, zip: c.zip, city: c.city, phone: c.phone }} />
         </aside>
       </div>

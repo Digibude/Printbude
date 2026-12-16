@@ -28,7 +28,11 @@ export async function setOrderStatus(form: FormData) {
   const status = String(form.get("status"));
   if (!ORDER_STATUS[status]) return;
   const tracking = String(form.get("tracking") || "").trim();
-  const o = await db.order.update({ where: { id }, data: { status } });
+  const current = await db.order.findUnique({ where: { id }, select: { shippedAt: true } });
+  const o = await db.order.update({
+    where: { id },
+    data: { status, ...(status === "VERSANDT" && !current?.shippedAt ? { shippedAt: new Date() } : {}) },
+  });
   await logEvent(id, "STATUS", `Status → ${ORDER_STATUS[status]}${tracking ? ` (Sendung ${tracking})` : ""}`);
   const site = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
   if (["IN_PRODUKTION", "VERSANDT"].includes(status)) {
@@ -63,4 +67,13 @@ export async function setDataStatus(form: FormData) {
       `Hallo ${item.order.firstName},\n\nbei Deinen Druckdaten für "${item.productName}" ist uns etwas aufgefallen:\n\n${reason || "Bitte melde Dich kurz bei uns."}\n\nBitte lade eine korrigierte Datei hoch:\n${site}/auftrag/${item.order.uploadToken}\n\nDein Printbude-Team`);
   }
   revalidatePath(`/admin/auftraege/${item.orderId}`);
+}
+
+export async function runReminderJob(_: unknown, form: FormData) {
+  await guard();
+  const { runReminders } = await import("@/lib/reminders");
+  const dryRun = String(form.get("dryRun")) === "1";
+  const r = await runReminders({ dryRun });
+  revalidatePath("/admin/erinnerungen");
+  return { ...r, dryRun };
 }

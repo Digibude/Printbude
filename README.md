@@ -27,3 +27,11 @@ Onlinedruckerei mit eigener Produktion und Gestaltungsservice. Next.js 15, Prism
 - "Nochmal bestellen" übernimmt Konfiguration und Druckdaten. Bereits geprüfte Daten überspringen den Datencheck.
 - Datenübernahme nur, wenn: Kunde eingeloggt, Ursprungsauftrag gehört ihm, Produkt und Optionen identisch.
 - Preise werden immer zum aktuellen Stand berechnet (Konto zeigt "damals / heute").
+
+## Nachbestell-Erinnerungen (Brevo)
+- Der Shop entscheidet, Brevo versendet (transaktionale API). Rhythmus pro Produkt: `reorderAfterDays` in products.ts, Start ab Versanddatum.
+- Täglich aufrufen: `curl -H "Authorization: Bearer $CRON_SECRET" https://DOMAIN/api/cron/erinnerungen` (Probelauf: `?dryRun=1`)
+- Regeln: max. 45 Tage überfällig, nicht wenn schon nachbestellt oder abgemeldet, mind. 21 Tage Abstand, mehrere Produkte = 1 Mail.
+- Rechtsgrundlage § 7 Abs. 3 UWG: Hinweis an der Kasse + Abmeldelink in jeder Mail + One-Click-Abmeldung (RFC 8058).
+- Env: BREVO_API_KEY, BREVO_SENDER_EMAIL/NAME, optional BREVO_REMINDER_TEMPLATE_ID (Params: FIRSTNAME, ITEMS[], UNSUBSCRIBE_URL), CRON_SECRET.
+- Dashboard: /admin/erinnerungen
