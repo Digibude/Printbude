@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-ink: #14110f;
+  --color-paper: #f6f3ee;
+  --color-card: #ffffff;
+  --color-line: #e4dfd6;
+  --color-muted: #6b645c;
+  --color-magenta: #e5007d;
+  --color-magenta-dark: #b80064;
+  --color-cyan: #009fe3;
+  --color-yellow: #ffe500;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .display { font-family: var(--font-display); letter-spacing: -0.02em; }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  border-radius: 999px; padding: .8rem 1.4rem; font-weight: 600; transition: all .15s;
 }
+.btn-primary { background: var(--color-magenta); color: white; }
+.btn-primary:hover { background: var(--color-magenta-dark); }
+.btn-dark { background: var(--color-ink); color: white; }
+.btn-dark:hover { background: #2c2724; }
+.btn-ghost { border: 1.5px solid var(--color-ink); }
+.btn-ghost:hover { background: var(--color-ink); color: white; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.input {
+  width: 100%; border: 1.5px solid var(--color-line); background: white; border-radius: .75rem;
+  padding: .7rem .9rem; outline: none; transition: border-color .15s;
+}
+.input:focus { border-color: var(--color-ink); }
+.label { display: block; font-size: .8rem; font-weight: 600; margin-bottom: .3rem; color: var(--color-muted); }
+
+/* Passermarken-Detail als Markenzeichen */
+.reg-mark { position: relative; }
+.reg-mark::before {
+  content: ""; position: absolute; left: -14px; top: 50%; width: 8px; height: 8px; border-radius: 99px;
+  background: var(--color-magenta); transform: translateY(-50%);
 }

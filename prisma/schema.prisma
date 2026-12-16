@@ -1,0 +1,85 @@
+// Printbude Datenmodell
+// Lokal: SQLite. Produktiv: provider = "postgresql" und DATABASE_URL anpassen.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Order {
+  id              String      @id @default(cuid())
+  number          String      @unique // z. B. PB-2026-000123
+  uploadToken     String      @unique // geheimer Link für Datei-Upload & Status
+  status          String      @default("EINGEGANGEN")
+  paymentMethod   String      // VORKASSE | RECHNUNG | MOLLIE
+  paymentStatus   String      @default("OFFEN") // OFFEN | BEZAHLT | FEHLGESCHLAGEN
+  molliePaymentId String?
+  email           String
+  phone           String?
+  company         String?
+  vatId           String?
+  firstName       String
+  lastName        String
+  street          String
+  zip             String
+  city            String
+  country         String      @default("DE")
+  shipFirstName   String?
+  shipLastName    String?
+  shipCompany     String?
+  shipStreet      String?
+  shipZip         String?
+  shipCity        String?
+  note            String?
+  netTotal        Int         // Cent
+  vatTotal        Int
+  shippingNet     Int
+  grossTotal      Int
+  items           OrderItem[]
+  events          OrderEvent[]
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+}
+
+model OrderItem {
+  id          String       @id @default(cuid())
+  orderId     String
+  order       Order        @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productSlug String
+  productName String
+  config      String       // JSON: gewählte Optionen
+  configLabel String       // lesbare Zusammenfassung für Produktion
+  quantity    Int
+  netPrice    Int          // Cent, gesamt für die Position
+  designService Boolean    @default(false)
+  dataStatus  String       @default("AUSSTEHEND") // AUSSTEHEND | HOCHGELADEN | GEPRUEFT | ABGELEHNT
+  files       UploadFile[]
+}
+
+model UploadFile {
+  id          String    @id @default(cuid())
+  itemId      String
+  item        OrderItem @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  originalName String
+  storedName  String
+  size        Int
+  mime        String
+  createdAt   DateTime  @default(now())
+}
+
+model OrderEvent {
+  id        String   @id @default(cuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  type      String
+  message   String
+  createdAt DateTime @default(now())
+}
+
+model Counter {
+  id    String @id
+  value Int
+}
