@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hook-video-zu-skill
+expected_outcome: |
+  Ein ausführbarer Skill zu Hooks und Formaten mit Quelle, der die Überschneidung mit reel-skripte nennt und nichts als gesehen ausgibt, was nur im Transkript stand.
