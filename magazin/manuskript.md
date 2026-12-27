@@ -1,6 +1,6 @@
 ---
 title: "Läuft bei Dir? Social Media für Unternehmen, die Besseres zu tun haben"
-subtitle: "Manuskript, Fassung 2. Nur Text, ohne Gestaltung. Stellen in [ECKIGEN KLAMMERN] sind offen."
+subtitle: "Manuskript, Fassung 3. Nur Text, ohne Gestaltung. Stellen in [ECKIGEN KLAMMERN] sind offen."
 ---
 
 # 1. Editorial
@@ -13,7 +13,7 @@ Du hast dieses Heft nicht bestellt. Ich schicke es Dir trotzdem, weil ich glaube
 
 Viele gute Betriebe sehen online kleiner aus, als sie sind. Die Arbeit stimmt, die Kunden sind zufrieden, und auf Instagram ist der letzte Beitrag ein Weihnachtsgruß vom vorletzten Jahr. Meistens fehlt es dabei an Zeit und an einem Plan. Beim Plan können wir helfen.
 
-Auf den nächsten Seiten steht, wie Social Media funktioniert, welche Inhalte zu Deinem Betrieb passen und was Werbung kosten darf. Ein eigenes Kapitel erklärt, wobei Dir KI hilft und wann Du sie kennzeichnen musst. Du kannst alles ohne uns umsetzen. Wenn Du nach Seite [X] merkst, dass Du das lieber abgibst, weißt Du ja, wo Du uns findest: mitten in Nürnberg, ein paar Schritte von der Kaiserburg.
+Auf den nächsten Seiten steht, wie Social Media funktioniert, welche Inhalte zu Deinem Betrieb passen und wie aus Zuschauern Anfragen werden. Ein eigenes Kapitel erklärt, wobei Dir KI hilft und wann Du sie kennzeichnen musst. Du kannst alles ohne uns umsetzen. Wenn Du nach Seite [X] merkst, dass Du das lieber abgibst, weißt Du ja, wo Du uns findest: mitten in Nürnberg, ein paar Schritte von der Kaiserburg.
 
 Viel Spaß beim Lesen und Reinkritzeln.
 
@@ -25,7 +25,7 @@ Hallo [VORNAME],
 
 danke, dass wir für Dich arbeiten dürfen. In diesem Heft steht, wie wir über Social Media denken und warum wir manches so machen, wie wir es machen.
 
-Schau Dir vor allem Kapitel 5 an. Mit dem Arbeitsblatt findest Du Themen, auf die wir von außen nie kommen würden. Schick es mir ausgefüllt zurück, dann bauen wir daraus die nächsten Videos.
+Schau Dir vor allem Kapitel 6 an. Mit dem Arbeitsblatt findest Du Themen, auf die wir von außen nie kommen würden. Schick es mir ausgefüllt zurück, dann bauen wir daraus die nächsten Videos.
 
 Und falls Dir beim Lesen jemand einfällt, der das auch brauchen kann: Leite es gern weiter.
 
@@ -57,7 +57,7 @@ Filmen kann sie vielleicht sogar besser als Du. Was Deine Firma sagt und wer ein
 
 **„Social Media bringt bei uns nichts.“**
 Woran hast Du das gemessen? Solange niemand fragt, woher der Kunde kommt, weiß es keiner.
-*Besser:* Frag ab heute jeden neuen Kunden: „Wie bist Du auf uns gekommen?“
+*Besser:* Frag jeden neuen Kunden: „Wo hast Du uns zum ersten Mal gesehen?“ Warum genau so, steht in Kapitel 5.
 
 ## Wer entscheidet, ob jemand Dein Video sieht?
 
@@ -114,7 +114,7 @@ Wenn diese Stunden bei Dir niemand übrig hat, gibt es zwei ehrliche Lösungen: 
 
 **8 bis 14: Läuft, wenn Zeit ist.** Die Basis stimmt, aber sie hängt an einer Person und deren Kalender. Dir hilft ein fester Drehtag im Monat am meisten.
 
-**15 bis 20: Läuft bei Dir.** Respekt. Jetzt lohnt sich Kapitel 6: Mach aus Deinen besten Videos Anzeigen.
+**15 bis 20: Läuft bei Dir.** Respekt. Jetzt lohnt sich Kapitel 7: Mach aus Deinen besten Videos Anzeigen.
 
 # 4. Fünf Kanäle. Du brauchst zwei.
 
@@ -130,7 +130,41 @@ Such Dir einen Hauptkanal und einen zweiten, auf dem dieselben Inhalte mitlaufen
 
 **Und Google?** Dein Google Unternehmensprofil kostet nichts und wird gern vergessen. Prüf heute Öffnungszeiten und Fotos und beantworte die letzten fünf Bewertungen.
 
-# 5. Content: Acht Formate und wie Du Deine Themen findest
+# 5. Kontaktpunkte: Wie viele Kontakte braucht ein Kunde?
+
+Sieben, sagt eine alte Marketingregel. Andere nennen elf oder fast dreißig. Einen sauberen Beleg für eine feste Zahl haben wir nicht gefunden.
+
+Beim Schlüsseldienst reicht einer, bei einem neuen Bad werden es viele. Wichtiger ist, wie der Weg aussieht. Ein erfundenes Beispiel: eine Frau, deren Bad in die Jahre gekommen ist.
+
+1. **Instagram:** Abends auf dem Sofa sieht sie Dein Video von einem Badumbau. „Schön“, denkt sie und wischt weiter.
+2. **Google:** Drei Wochen später tropft die Dusche. Sie sucht „Badsanierung Nürnberg“, findet Dich und liest Bewertungen.
+3. **Deine Homepage:** Sie öffnet sie am Handy und sucht Bilder, Ablauf und eine Preisspanne.
+4. **Dein Profil:** Sie schaut auf Instagram nach: Wer sind die, und gibt es sie noch?
+5. **Eine Anzeige:** Ein paar Tage danach erzählt dort ein Kunde, wie sein Umbau lief.
+6. **Die Nachbarin:** „Die waren bei uns auch, die sind pünktlich.“
+
+**Die Anfrage:** Sonntag, 21:40 Uhr. Sie füllt Dein Formular aus.
+
+**Und dann fragst Du, wie sie Dich gefunden hat.** „Über Google“, sagt sie. Google bekommt das Lob, und das Video vom Anfang wird gestrichen, weil es angeblich nichts bringt. Frag deshalb: „Wo hast Du uns zum ersten Mal gesehen?“
+
+## Die Lösung: Lass die Spur nie abreißen
+
+An jeder Station hat Dein Interessent eine andere Frage. Findet er keine Antwort, ist er weg, und Du erfährst es nicht.
+
+| Station | Seine Frage | Das muss er dort finden |
+|---|---|---|
+| Social Media | Können die das? | Echte Arbeiten, echte Gesichter, Dein Ort im Text |
+| Google | Sind andere zufrieden? | Aktuelle Fotos und Öffnungszeiten, Antworten auf Bewertungen |
+| Homepage | Passt das zu mir, und was kostet es? | Ablauf, Beispiele, eine Preisspanne und auf jeder Seite ein Weg zur Anfrage |
+| Dein Profil | Gibt es die noch? | Ein Beitrag aus den letzten 14 Tagen und ein Link, der funktioniert |
+| Anzeige | Warum gerade jetzt? | Eine Kundenstimme oder ein klares Angebot |
+| Anfrage | Wann höre ich etwas? | Sofort eine Bestätigung und ein Rückruf am selben Tag |
+
+Überall derselbe Name, dasselbe Logo, dieselbe Telefonnummer. Sonst fängt er an jeder Station von vorn an.
+
+**Jetzt Du: Ruf Deine letzten drei Kunden an.** Frag, wo sie Dich zuerst gesehen haben und was sie danach angeschaut haben. Trag die Stationen ein. Wo mehrere vorbeikamen, lohnt sich die Arbeit zuerst.
+
+# 6. Content: Acht Formate und wie Du Deine Themen findest
 
 Dir muss nicht jede Woche etwas Neues einfallen. Du brauchst Formate, die Du immer wieder füllst. Jedes hat eine Aufgabe.
 
@@ -213,7 +247,7 @@ Stell jeder Idee drei Fragen: Interessiert das Deinen besten Kunden aus Schritt 
 | Handel | „Welche Matratze passt zu mir?“ | Der Irrtum | „Hart ist gut für den Rücken?“ |
 | Handel | Neue Ware wird ausgepackt | Hinter der Tür | „Drei Paletten, und ich weiß nicht, wohin.“ |
 
-# 6. Performance Marketing: Werbung, die sich rechnet
+# 7. Performance Marketing: Werbung, die sich rechnet
 
 Performance Marketing heißt: Du bezahlst Anzeigen und weißt hinterher, was eine Anfrage gekostet hat. Eine Anzeige macht ein gutes Video größer. Ein schlechtes macht sie nur teurer.
 
@@ -264,7 +298,46 @@ Bei 160 Euro bleibt in diesem Beispiel nichts übrig. Bei 53 Euro behältst Du z
 
 **Zu spät zurückrufen.** Wer heute anfragt, fragt meist auch woanders. Sonst bezahlst Du die Anzeige und der Nächste bekommt den Auftrag.
 
-# 7. KI: Was sie Dir abnimmt und was nicht
+# 8. Anfragen steigern: Vom ersten Video bis zur Anfrage
+
+Funnel heißt Trichter. Oben schauen viele zu, unten melden sich wenige. Bei Meta, also Instagram und Facebook, bekommt jede Stufe ihre eigene Anzeige.
+
+| Stufe | Wer | Was | Zahl |
+|---|---|---|---|
+| Kennenlernen | Leute in Deiner Region, die Dich noch nicht kennen | Der Handgriff, Vorher, nachher | Wie viele schauen länger zu? |
+| Vertrauen | Leute, die ein Video gesehen oder Dein Profil besucht haben | Die Kundenfrage, Der Kunde erzählt | Wie viele klicken? |
+| Anfragen | Leute, die schon auf Deiner Seite waren, und ähnliche | Das Angebot | Was kostet eine Anfrage? |
+
+**Kleines Budget?** Dann teil es nicht auf drei Stufen auf. Nimm eine Kampagne mit dem Ziel Leads und leg drei verschiedene Videos hinein, eins aus jeder Stufe.
+
+**So rechnet sich der Trichter:** 40.000 Mal wird Deine Anzeige gezeigt. 400 Leute klicken (1 Prozent). 20 fragen an (5 Prozent davon). 4 werden Kunden. Fragen auf Deiner Seite 10 statt 5 Prozent an, hast Du 40 Anfragen. Beim selben Budget. *Rechenbeispiel mit 1.060 Euro Werbebudget, keine Prognose.*
+
+## Wo landet der Klick?
+
+**Formular direkt in der App.** Name und Nummer sind oft schon ausgefüllt. Das bringt meist mehr Anfragen, aber auch mehr halbherzige. Nimm die Variante, bei der man seine Angaben noch einmal bestätigt, und stell eine eigene Frage dazu. Passt, wenn Du schnell zurückrufst und Dein Angebot in einem Satz erklärt ist.
+
+**Eigene Landingpage.** Eine Seite, ein Angebot, ein Formular. Es melden sich meist weniger Leute, dafür wissen sie besser, worum es geht. Passt, wenn Dein Angebot Erklärung braucht oder ein Auftrag viel Geld kostet.
+
+Teste beides und vergleiche am Ende die Kosten pro Auftrag. Die Kosten pro Anfrage allein führen Dich in die Irre.
+
+**Das gehört auf die Seite**
+
+1. Derselbe Satz wie in der Anzeige
+2. Für wen es ist und für wen nicht
+3. Ein Beweis: Kundenstimme, Foto, Zahl
+4. Was nach dem Absenden passiert
+5. Höchstens fünf Felder
+
+**Und nach dem Absenden**
+
+- **Sofort:** Bestätigung mit Namen und Uhrzeit für den Rückruf
+- **Tag 1:** Anruf am selben Tag
+- **Tag 2:** Zweiter Versuch zu einer anderen Uhrzeit, dazu eine kurze Nachricht
+- **Tag 5:** Letzte Nachricht mit einem klaren nächsten Schritt
+
+**Bevor Du startest:** Ins Formular gehört ein Link zu Deiner Datenschutzerklärung. Das Meta-Pixel, das Besucher Deiner Seite wiedererkennt, darf erst nach deren Einwilligung laden. Lass das einmal prüfen, bevor Geld fließt.
+
+# 9. KI: Was sie Dir abnimmt und was nicht
 
 KI ist wie ein sehr schneller Praktikant. Er hat viel gelesen, kennt Deinen Betrieb nicht und sagt nie, wenn er etwas nicht weiß. Gib ihm gute Unterlagen und prüf, was er abliefert.
 
@@ -272,7 +345,7 @@ KI ist wie ein sehr schneller Praktikant. Er hat viel gelesen, kennt Deinen Betr
 
 **„KI macht jetzt unser Social Media.“**
 Sie macht Texte, Bilder und Schnitt schneller. Was Deine Kunden letzte Woche gefragt haben, weiß sie erst, wenn Du es ihr sagst.
-*Besser:* Füll zuerst das Arbeitsblatt aus Kapitel 5 aus und gib es der KI als Grundlage.
+*Besser:* Füll zuerst das Arbeitsblatt aus Kapitel 6 aus und gib es der KI als Grundlage.
 
 **„Das merkt doch keiner.“**
 Doch. Texte ohne ein einziges konkretes Detail und Gesichter wie aus dem Katalog fallen auf, und dann glaubt man Dir auch den Rest nicht mehr.
@@ -339,7 +412,7 @@ Garantieren kann Dir einen Platz in der Antwort niemand. Diese drei Dinge kannst
 2. Deine Website beantwortet echte Kundenfragen in klaren Sätzen. Die Liste dafür hast Du schon aus Schritt 2 im Arbeitsblatt.
 3. Zufriedene Kunden schreiben in ihre Bewertung, was Du für sie gemacht hast. Bitte sie darum.
 
-# 8. Mitarbeiter gewinnen
+# 10. Mitarbeiter gewinnen
 
 Die meisten guten Leute haben schon einen Job. Sie lesen keine Stellenanzeigen, aber abends auf dem Sofa schauen sie Videos. Dort kannst Du sie erreichen.
 
@@ -355,7 +428,7 @@ Die meisten guten Leute haben schon einen Job. Sie lesen keine Stellenanzeigen, 
 
 **Streich diese Sätze aus Deiner Anzeige:** „Wir sind ein dynamisches Team“, „Leistungsgerechte Vergütung“, „Obst und Getränke gratis“. Schreib stattdessen, was in Deinem Betrieb wirklich anders ist, zum Beispiel: „Freitag um 13 Uhr ist Schluss.“
 
-# 9. Zwei Beispiele aus der Praxis
+# 11. Zwei Beispiele aus der Praxis
 
 [OFFEN: Kunde 1 und Kunde 2, jeweils mit Freigabe]
 
@@ -370,13 +443,13 @@ Aufbau pro Beispiel, so fragen wir es beim Kunden ab:
 
 *Kandidat: Wolff & Müller, Bauleiter in Stuttgart, 18 Tage, 36 qualifizierte Bewerber. Zahlen und Freigabe prüfen.*
 
-# 10. Dein Plan für die nächsten 30 Tage
+# 12. Dein Plan für die nächsten 30 Tage
 
 | Tag | Was Du machst |
 |---|---|
 | 1 | Selbsttest ausfüllen, Hauptkanal festlegen |
 | 2 | Profil aufräumen: Was, wo, Link, Impressum |
-| 3 | Arbeitsblatt aus Kapitel 5 ausfüllen |
+| 3 | Arbeitsblatt aus Kapitel 6 ausfüllen |
 | 5 | Drehtag: So viele der acht Videos wie möglich. Kundenvideo und Vorher, nachher extra einplanen |
 | 6 bis 7 | Schneiden, Untertitel, Texte |
 | 8 | Beitrag 1: Der Handgriff |
@@ -387,9 +460,9 @@ Aufbau pro Beispiel, so fragen wir es beim Kunden ab:
 | 24 | Beitrag 6: Hinter der Tür |
 | 26 | Beitrag 7: Der Kunde erzählt |
 | 28 | Beitrag 8: Das Angebot |
-| 30 | Auswerten: Von den zwei besten mehr machen, die zwei schwächsten streichen |
+| 30 | Auswerten: Die zwei besten als Anzeige testen, siehe Kapitel 8 |
 
-# 11. Angebot und Rückseite
+# 13. Angebot und Rückseite
 
 ## Für Neukunden
 
