@@ -1,6 +1,6 @@
 ---
 title: "Läuft bei Dir? Social Media für Unternehmen, die Besseres zu tun haben"
-subtitle: "Manuskript, Fassung 1. Nur Text, ohne Gestaltung. Stellen in [ECKIGEN KLAMMERN] sind offen."
+subtitle: "Manuskript, Fassung 2. Nur Text, ohne Gestaltung. Stellen in [ECKIGEN KLAMMERN] sind offen."
 ---
 
 # 1. Editorial
@@ -13,7 +13,7 @@ Du hast dieses Heft nicht bestellt. Ich schicke es Dir trotzdem, weil ich glaube
 
 Viele gute Betriebe sehen online kleiner aus, als sie sind. Die Arbeit stimmt, die Kunden sind zufrieden, und auf Instagram ist der letzte Beitrag ein Weihnachtsgruß vom vorletzten Jahr. Meistens fehlt es dabei an Zeit und an einem Plan. Beim Plan können wir helfen.
 
-Auf den nächsten Seiten steht, wie Social Media funktioniert, welche Inhalte zu Deinem Betrieb passen und was Werbung kosten darf. Du kannst alles ohne uns umsetzen. Wenn Du nach Seite [X] merkst, dass Du das lieber abgibst, weißt Du ja, wo Du uns findest: mitten in Nürnberg, ein paar Schritte von der Kaiserburg.
+Auf den nächsten Seiten steht, wie Social Media funktioniert, welche Inhalte zu Deinem Betrieb passen und was Werbung kosten darf. Ein eigenes Kapitel erklärt, wobei Dir KI hilft und wann Du sie kennzeichnen musst. Du kannst alles ohne uns umsetzen. Wenn Du nach Seite [X] merkst, dass Du das lieber abgibst, weißt Du ja, wo Du uns findest: mitten in Nürnberg, ein paar Schritte von der Kaiserburg.
 
 Viel Spaß beim Lesen und Reinkritzeln.
 
@@ -264,7 +264,82 @@ Bei 160 Euro bleibt in diesem Beispiel nichts übrig. Bei 53 Euro behältst Du z
 
 **Zu spät zurückrufen.** Wer heute anfragt, fragt meist auch woanders. Sonst bezahlst Du die Anzeige und der Nächste bekommt den Auftrag.
 
-# 7. Mitarbeiter gewinnen
+# 7. KI: Was sie Dir abnimmt und was nicht
+
+KI ist wie ein sehr schneller Praktikant. Er hat viel gelesen, kennt Deinen Betrieb nicht und sagt nie, wenn er etwas nicht weiß. Gib ihm gute Unterlagen und prüf, was er abliefert.
+
+## Drei Irrtümer über KI
+
+**„KI macht jetzt unser Social Media.“**
+Sie macht Texte, Bilder und Schnitt schneller. Was Deine Kunden letzte Woche gefragt haben, weiß sie erst, wenn Du es ihr sagst.
+*Besser:* Füll zuerst das Arbeitsblatt aus Kapitel 5 aus und gib es der KI als Grundlage.
+
+**„Das merkt doch keiner.“**
+Doch. Texte ohne ein einziges konkretes Detail und Gesichter wie aus dem Katalog fallen auf, und dann glaubt man Dir auch den Rest nicht mehr.
+*Besser:* In jeden Text gehört etwas, das nur Dein Betrieb wissen kann: eine Zahl, ein Name, ein Missgeschick.
+
+**„KI ist nichts für uns.“**
+Du musst keine Videos damit erzeugen. Schon Untertitel und Textentwürfe sparen Dir jede Woche Zeit.
+*Besser:* Fang mit einer einzigen Aufgabe an, die Dich nervt.
+
+## Was Du abgeben kannst
+
+| Aufgabe | KI? | Warum |
+|---|---|---|
+| Ideen sammeln, Varianten für den ersten Satz | Ja | Du suchst aus zwanzig Vorschlägen die zwei guten heraus. |
+| Untertitel und Rohschnitt | Ja | Spart viel Zeit. Namen und Fachwörter gegenlesen. |
+| Texte unter den Beiträgen | Als Entwurf | Fakten prüfen und so umschreiben, wie Du redest. |
+| Bilder und Videos für Ideen, die man nicht drehen kann | Ja, gekennzeichnet | Zum Beispiel: Deine Maschine fliegt durchs Weltall. |
+| Antworten auf Kommentare und Beschwerden | Nur als Entwurf | Wer sich ärgert, will einen Menschen. |
+| Dein Team, Deine Kunden, Deine Ergebnisse | Nein | Ein erfundener Mitarbeiter oder ein erfundenes Vorher, nachher ist Täuschung. |
+
+**Unsere Faustregel:** KI für die Idee, die Kamera für den Beweis.
+
+## Drei Prompts zum Abschreiben
+
+Je mehr Du vorgibst, desto weniger klingt es nach Maschine.
+
+**1. Aus Kundenfragen Themen machen**
+„Du hilfst einem [BETRIEB] in [ORT]. Unser bester Kunde: [SCHRITT 1]. Diese Fragen bekommen wir oft: [SCHRITT 2]. Mach aus jeder Frage drei Ideen für ein Video unter 45 Sekunden, das wir mit dem Handy drehen können. Nenn jeweils den ersten Satz und was man sieht. Wenn Dir Informationen fehlen, frag mich zuerst.“
+
+**2. In Deinem Ton schreiben**
+„Hier sind drei Nachrichten, die ich selbst geschrieben habe: [TEXTE]. Beschreib in fünf Punkten, wie ich schreibe. Schreib dann einen Text zu diesem Video: [INHALT]. Höchstens 60 Wörter, keine Werbesprache, erfinde keine Fakten.“
+
+**3. Den eigenen Text prüfen lassen**
+„Lies diesen Text als skeptischer Kunde: [TEXT]. Welcher Satz könnte bei jedem anderen Betrieb genauso stehen? Welche Frage bleibt offen?“
+
+*Kundennamen, Telefonnummern und Bewerbungen gehören nicht in ein KI-Programm, solange der Datenschutz dafür nicht geklärt ist.*
+
+## Wann Du KI kennzeichnen musst
+
+Seit dem 2. August 2026 gilt in der EU: Wirkt ein mit KI erzeugtes oder verändertes Bild, Video oder eine Stimme fälschlich echt, musst Du das offenlegen. Es kommt darauf an, wie es auf die Zuschauer wirkt. Ob Du jemanden täuschen wolltest, spielt keine Rolle.
+
+| Das hast Du gemacht | Hinweis nötig? |
+|---|---|
+| Realistisches KI-Video von einer Person in Deinem Betrieb | Ja |
+| KI-Foto von einem Gebäude oder Produkt, das echt aussieht | Ja |
+| Mitarbeiterstimme mit KI nachgemacht | Ja, und vorher schriftlich fragen |
+| Echtes Foto, nur Helligkeit und Farbe korrigiert | Nein |
+| Klar erkennbare Zeichnung oder Comic | In der Regel nein |
+| KI-Entwurf für einen normalen Werbetext, von Dir geprüft | In der Regel nein |
+
+**So machst Du es richtig:** Setz den Hinweis gut sichtbar ins Bild oder an den Anfang des Videos. Nur im Text darunter reicht nach den Leitlinienentwürfen der EU-Kommission nicht aus. Schalte zusätzlich das KI-Label der Plattform ein.
+
+**Warum sich das auch ohne Gesetz lohnt:** Instagram und Facebook empfehlen realistische KI-Inhalte ohne Kennzeichnung seit Dezember 2026 nicht mehr weiter. Neue Leute bekommen Dein Video dann kaum noch zu sehen.
+
+*Stand: Dezember 2026. Quellen: Artikel 50 KI-Verordnung, Legal Tribune Online (1. Juli 2026), Meta Transparency Center. Das ist ein Überblick und keine Rechtsberatung.*
+
+## Findet die KI Deinen Betrieb?
+
+Immer mehr Leute fragen ChatGPT oder Google nach einer Empfehlung, statt selbst zu suchen. Mach den Test: Frag nach dem, was Du anbietest, plus Deinem Ort. Wirst Du genannt? Stimmt, was dort steht?
+
+Garantieren kann Dir einen Platz in der Antwort niemand. Diese drei Dinge kannst Du aber selbst in Ordnung bringen:
+
+1. Name, Adresse und Leistungen stehen überall gleich: Website, Google, Social Media.
+2. Deine Website beantwortet echte Kundenfragen in klaren Sätzen. Die Liste dafür hast Du schon aus Schritt 2 im Arbeitsblatt.
+3. Zufriedene Kunden schreiben in ihre Bewertung, was Du für sie gemacht hast. Bitte sie darum.
+
+# 8. Mitarbeiter gewinnen
 
 Die meisten guten Leute haben schon einen Job. Sie lesen keine Stellenanzeigen, aber abends auf dem Sofa schauen sie Videos. Dort kannst Du sie erreichen.
 
@@ -280,7 +355,7 @@ Die meisten guten Leute haben schon einen Job. Sie lesen keine Stellenanzeigen, 
 
 **Streich diese Sätze aus Deiner Anzeige:** „Wir sind ein dynamisches Team“, „Leistungsgerechte Vergütung“, „Obst und Getränke gratis“. Schreib stattdessen, was in Deinem Betrieb wirklich anders ist, zum Beispiel: „Freitag um 13 Uhr ist Schluss.“
 
-# 8. Zwei Beispiele aus der Praxis
+# 9. Zwei Beispiele aus der Praxis
 
 [OFFEN: Kunde 1 und Kunde 2, jeweils mit Freigabe]
 
@@ -295,7 +370,7 @@ Aufbau pro Beispiel, so fragen wir es beim Kunden ab:
 
 *Kandidat: Wolff & Müller, Bauleiter in Stuttgart, 18 Tage, 36 qualifizierte Bewerber. Zahlen und Freigabe prüfen.*
 
-# 9. Dein Plan für die nächsten 30 Tage
+# 10. Dein Plan für die nächsten 30 Tage
 
 | Tag | Was Du machst |
 |---|---|
@@ -314,7 +389,7 @@ Aufbau pro Beispiel, so fragen wir es beim Kunden ab:
 | 28 | Beitrag 8: Das Angebot |
 | 30 | Auswerten: Von den zwei besten mehr machen, die zwei schwächsten streichen |
 
-# 10. Angebot und Rückseite
+# 11. Angebot und Rückseite
 
 ## Für Neukunden
 
