@@ -1,4 +1,5 @@
-"""Baut die Layoutprobe (Cover + 2 Doppelseiten) als HTML. PDF: node render.js"""
+"""Baut die Layoutprobe (Cover + 7 Doppelseiten) als HTML. PDF: node render.js"""
+from seiten import CSS,A1,A2,F,W,P
 fragen=["Auf Deinem wichtigsten Kanal ist in den letzten 14 Tagen etwas erschienen.",
 "Wer Dein Profil zum ersten Mal öffnet, versteht in fünf Sekunden, was Du anbietest und wo.",
 "Im Profil gibt es einen Link, der direkt zur Anfrage oder Bewerbung führt.",
@@ -45,12 +46,12 @@ li span{{display:flex;gap:2.2mm}}li i{{font:700 9.5pt/7.6mm Man;width:8mm;height
 .hd{{font-weight:800;color:var(--b);font-size:11pt;padding-bottom:3mm}}
 .k{{border-top:.35mm solid var(--k);padding:4mm 0;align-items:start;height:24mm}}.k h3{{font-size:40pt}}.k p{{font-size:11pt;line-height:1.42}}.d{{display:flex;gap:1.6mm;padding-top:1.5mm}}.d i{{width:4.4mm;height:4.4mm;border-radius:50%;border:.35mm solid var(--b)}}.d .on{{background:var(--b)}}
 .box{{position:absolute;bottom:20mm;height:42mm;border-radius:4mm;padding:7mm 9mm}}
-</style><body>
+{CSS}</style><body>
 <section class="c"><img class="foto" src="assets/erkan.jpg"><img class="logo" src="assets/logo-weiss.png"><div class="nr">Ausgabe 01 / 2027</div>
 <h1>Läuft<br>bei Dir?</h1><div class="sub">Social Media für Unternehmen, die Besseres zu tun haben.</div>
-<div class="t"><p><b>8</b>Der Selbsttest: zehn Aussagen, ein ehrliches Ergebnis</p><p><b>10</b>Fünf Kanäle und welche davon Du Dir sparen kannst</p><p><b>14</b>30 Tage Themen zum Klauen</p></div></section>
+<div class="t"><p><b>8</b>Der Selbsttest: zehn Aussagen, ein ehrliches Ergebnis</p><p><b>12</b>Acht Formate und wie Du Deine eigenen Themen findest</p><p><b>16</b>Was eine Anfrage kosten darf</p></div></section>
 
-<section class="s test"><div class="p blau"><h2>Hand<br>aufs<br>Handy.</h2>
+{A1}{A2}<section class="s test"><div class="p blau"><h2>Hand<br>aufs<br>Handy.</h2>
 <p class="lead" style="width:128mm;margin:9mm 0 10mm">Öffne Dein Firmenprofil und geh die zehn Aussagen durch. Stimmt: 2 Punkte. Stimmt halb: 1 Punkt. Stimmt nicht: 0. Dauert drei Minuten, ein Kugelschreiber reicht.</p>
 <ol>{q(0,4)}</ol></div>
 <div class="p r"><ol>{q(4,10)}</ol>
@@ -65,5 +66,5 @@ li span{{display:flex;gap:2.2mm}}li i{{font:700 9.5pt/7.6mm Man;width:8mm;height
 <div class="hd"><span></span><span>Das spricht dafür</span><span>Lass es, wenn …</span><span>Aufwand (unsere Einschätzung)</span></div>{rows}</div>
 <div class="box blau" style="left:16mm;width:178mm"><h3 style="font-size:30pt;margin-bottom:3.5mm">Und Google?</h3><p style="font-size:11pt">Dein Google Unternehmensprofil kostet nichts und wird gern vergessen. Prüf heute Öffnungszeiten und Fotos und beantworte die letzten fünf Bewertungen.</p></div>
 <div class="box" style="left:226mm;width:178mm;background:var(--l)"><h3 style="font-size:30pt;margin-bottom:3.5mm">Unsere Faustregel</h3><p style="font-size:11pt">Einmal drehen, zweimal nutzen. Ein Hochkantvideo für Instagram funktioniert meist auch auf TikTok, Facebook oder als YouTube Short. Neu schreiben musst Du oft nur den Text dazu.</p></div>
-{foot(10,11,"Kanäle")}</section></body></html>'''
+{foot(10,11,"Kanäle")}</section>{F}{W}{P}</body></html>'''
 open("probe.html","w").write(html)
