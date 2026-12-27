@@ -462,7 +462,15 @@ Aufbau pro Beispiel, so fragen wir es beim Kunden ab:
 | 28 | Beitrag 8: Das Angebot |
 | 30 | Auswerten: Die zwei besten als Anzeige testen, siehe Kapitel 8 |
 
-# 13. Angebot und Rückseite
+# Anzeige Printbude (Seite 27, Umschlag innen)
+
+**Und jetzt etwas, das keiner wegwischt.**
+Visitenkarten, Flyer, Plakate und Food-Verpackung mit Deinem Logo. Mit QR-Code drauf landet Dein Kunde direkt auf Deinem Profil.
+
+**Gestaltet. Gedruckt. Geliefert.** Du bringst fertige Druckdaten mit, oder unser Grafikteam setzt sie Dir druckfertig auf. Der Datencheck kostet nichts, und Du hast einen festen Ansprechpartner in Nürnberg.
+print-bude.de
+
+# 13. Angebot und Rückseite (Seite 28)
 
 ## Für Neukunden
 
