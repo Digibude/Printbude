@@ -464,11 +464,13 @@ Aufbau pro Beispiel, so fragen wir es beim Kunden ab:
 
 # Anzeige Printbude (Seite 27, Umschlag innen)
 
-**Und jetzt etwas, das keiner wegwischt.**
-Visitenkarten, Flyer, Plakate und Food-Verpackung mit Deinem Logo. Mit QR-Code drauf landet Dein Kunde direkt auf Deinem Profil.
+Motiv: die drei Kreise des Logos als Fingerabdrücke in Cyan, Magenta und Gelb.
 
-**Gestaltet. Gedruckt. Geliefert.** Du bringst fertige Druckdaten mit, oder unser Grafikteam setzt sie Dir druckfertig auf. Der Datencheck kostet nichts, und Du hast einen festen Ansprechpartner in Nürnberg.
-print-bude.de
+**Gedrucktes Heft: Wisch mal.** Geht nicht. Papier bleibt liegen, auf dem Tresen oder in der Jackentasche Deines Kunden.
+
+**PDF: Fass mal an.** Geht am Bildschirm schlecht. Papier liegt auf dem Tresen oder steckt in der Jackentasche Deines Kunden.
+
+Visitenkarten, Flyer, Plakate und Verpackung mit Deinem Logo. Ein Projekt von Digitalbude. print-bude.de
 
 # 13. Angebot und Rückseite (Seite 28)
 
