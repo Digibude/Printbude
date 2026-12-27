@@ -1,0 +1,331 @@
+---
+title: "Läuft bei Dir? Social Media für Unternehmen, die Besseres zu tun haben"
+subtitle: "Manuskript, Fassung 1. Nur Text, ohne Gestaltung. Stellen in [ECKIGEN KLAMMERN] sind offen."
+---
+
+# 1. Editorial
+
+## Fassung für Neukunden (Post)
+
+Hallo,
+
+Du hast dieses Heft nicht bestellt. Ich schicke es Dir trotzdem, weil ich glaube, dass Du etwas damit anfangen kannst.
+
+Viele gute Betriebe sehen online kleiner aus, als sie sind. Die Arbeit stimmt, die Kunden sind zufrieden, und auf Instagram ist der letzte Beitrag ein Weihnachtsgruß vom vorletzten Jahr. Meistens fehlt es dabei an Zeit und an einem Plan. Beim Plan können wir helfen.
+
+Auf den nächsten Seiten steht, wie Social Media funktioniert, welche Inhalte zu Deinem Betrieb passen und was Werbung kosten darf. Du kannst alles ohne uns umsetzen. Wenn Du nach Seite [X] merkst, dass Du das lieber abgibst, weißt Du ja, wo Du uns findest: mitten in Nürnberg, ein paar Schritte von der Kaiserburg.
+
+Viel Spaß beim Lesen und Reinkritzeln.
+
+Erkan Kaya, Digitalbude
+
+## Fassung für Bestandskunden (PDF)
+
+Hallo [VORNAME],
+
+danke, dass wir für Dich arbeiten dürfen. In diesem Heft steht, wie wir über Social Media denken und warum wir manches so machen, wie wir es machen.
+
+Schau Dir vor allem Kapitel 5 an. Mit dem Arbeitsblatt findest Du Themen, auf die wir von außen nie kommen würden. Schick es mir ausgefüllt zurück, dann bauen wir daraus die nächsten Videos.
+
+Und falls Dir beim Lesen jemand einfällt, der das auch brauchen kann: Leite es gern weiter.
+
+Erkan
+
+# 2. Aufklärung: Was Du über Social Media wissen solltest
+
+## Sechs Sätze, die Dich Geld kosten
+
+**„Wir brauchen mehr Follower.“**
+Follower bezahlen keine Rechnungen. 800 Menschen aus Deiner Region sind für einen Betrieb vor Ort mehr wert als 10.000, die nie bei Dir kaufen können.
+*Besser:* Schreib einmal im Monat auf, wie viele Anfragen über Social Media kamen.
+
+**„Wir posten, wenn wir Zeit haben.“**
+Dann ist im Januar viel los und ab März Stille. Wer Dich im Mai findet, fragt sich, ob es Dich noch gibt.
+*Besser:* Leg einen Rhythmus fest, den Du auch in einer vollen Woche schaffst, und dreh auf Vorrat.
+
+**„Das muss viral gehen.“**
+Eine Million Aufrufe aus aller Welt füllen keinen Terminkalender in Nürnberg. Ein Video mit 2.000 Aufrufen aus dem Umkreis kann das durchaus.
+*Besser:* Nenn Deinen Ort und Deine Region im Video und im Text.
+
+**„Unsere Branche ist zu langweilig.“**
+Beim Fräsen, Fliesenlegen oder Teigkneten schauen Menschen gern zu, wenn jemand sein Handwerk kann. Langweilig ist das gekaufte Foto mit dem Händedruck.
+*Besser:* Film den Teil Deiner Arbeit, bei dem Besucher stehen bleiben.
+
+**„Das macht die Praktikantin nebenbei.“**
+Filmen kann sie vielleicht sogar besser als Du. Was Deine Firma sagt und wer eine Anfrage zurückruft, bleibt trotzdem Chefsache.
+*Besser:* Eine Person entscheidet über Themen und Freigabe. Drehen und schneiden darf jemand anderes.
+
+**„Social Media bringt bei uns nichts.“**
+Woran hast Du das gemessen? Solange niemand fragt, woher der Kunde kommt, weiß es keiner.
+*Besser:* Frag ab heute jeden neuen Kunden: „Wie bist Du auf uns gekommen?“
+
+## Wer entscheidet, ob jemand Dein Video sieht?
+
+Kein Mensch sitzt da und sucht aus. Die Plattform zeigt Dein Video zuerst ein paar Leuten, von denen sie glaubt, dass es ihnen gefällt. Reagieren die, bekommen es mehr zu sehen. Reagieren sie nicht, ist nach kurzer Zeit Schluss.
+
+Deshalb kann auch ein kleiner Betrieb Leute erreichen, die noch nie von ihm gehört haben. Instagram-Chef Adam Mosseri nennt drei Werte als die wichtigsten:
+
+1. **Wie lange schauen die Leute zu?** Fang mit dem Ergebnis oder der Frage an und spar Dir das Logo am Anfang.
+2. **Wie viele drücken auf Gefällt mir?** Das zählt etwas mehr bei Leuten, die Dir schon folgen.
+3. **Wie viele schicken es weiter?** Das zählt etwas mehr bei Leuten, die Dich noch nicht kennen. Frag Dich vor dem Dreh: Wer würde das wem schicken?
+
+**So vergleichst Du fair:** Teile die Reaktionen durch die erreichten Konten. 60 Likes bei 2.000 Erreichten sind 3 Prozent, 200 Likes bei 20.000 nur 1 Prozent. Der erste Beitrag war der bessere.
+
+*Quelle: Adam Mosseri auf Instagram, Januar 2025. Andere Plattformen gewichten anders.*
+
+## Was Dich Ärger kosten kann
+
+- **Musik:** Die bekannten Songs in der App sind meist nur für private Nutzung freigegeben. Für Firmen haben Meta und TikTok eigene Musikbibliotheken. Nimm Musik daraus oder eine eigene Lizenz.
+- **Gesichter:** Hol Dir von Mitarbeitern und Kunden vor dem Dreh eine schriftliche Einwilligung. Klär auch, was passiert, wenn jemand die Firma verlässt.
+- **Impressum:** Ein Firmenprofil braucht eins. Ein gut sichtbarer Link zum Impressum Deiner Website ist der übliche Weg.
+- **Fremde Bilder:** Aus der Google-Suche kopieren kann teuer werden. Selbst fotografieren ist billiger und meistens besser.
+
+*Das ist ein Überblick und keine Rechtsberatung.*
+
+## Was kostet das alles an Zeit?
+
+Rechne beim Selbermachen für zwei Beiträge pro Woche ungefähr so [WERTE BITTE VOM TEAM PRÜFEN]:
+
+| Aufgabe | Zeit im Monat |
+|---|---|
+| Themen festlegen | 1 Stunde |
+| Drehen, alles an einem Termin | 3 bis 4 Stunden |
+| Schneiden und Texte schreiben | 6 bis 8 Stunden |
+| Kommentare und Nachrichten | 2 Stunden |
+
+Wenn diese Stunden bei Dir niemand übrig hat, gibt es zwei ehrliche Lösungen: weniger machen oder abgeben.
+
+# 3. Selbsttest: Hand aufs Handy
+
+Öffne Dein Firmenprofil. Stimmt: 2 Punkte. Stimmt halb: 1 Punkt. Stimmt nicht: 0.
+
+1. Auf Deinem wichtigsten Kanal ist in den letzten 14 Tagen etwas erschienen.
+2. Wer Dein Profil zum ersten Mal öffnet, versteht in fünf Sekunden, was Du anbietest und wo.
+3. Im Profil gibt es einen Link, der direkt zur Anfrage oder Bewerbung führt.
+4. In den letzten neun Beiträgen sind Menschen aus Deinem Betrieb zu sehen.
+5. Nachrichten und Kommentare werden innerhalb eines Werktags beantwortet.
+6. Du weißt, welcher Beitrag zuletzt eine Anfrage gebracht hat.
+7. Mindestens jeder dritte Beitrag ist ein Video.
+8. Die Themen für die nächsten vier Wochen stehen fest.
+9. Es wird auch dann gepostet, wenn die zuständige Person im Urlaub ist.
+10. Ein guter Bewerber würde nach einem Blick auf Dein Profil anrufen.
+
+**0 bis 7: Licht an, keiner da.** Interessenten finden Dich und sehen einen verlassenen Kanal. Fang mit Aussage 2 und 3 an, das ist an einem Nachmittag erledigt.
+
+**8 bis 14: Läuft, wenn Zeit ist.** Die Basis stimmt, aber sie hängt an einer Person und deren Kalender. Dir hilft ein fester Drehtag im Monat am meisten.
+
+**15 bis 20: Läuft bei Dir.** Respekt. Jetzt lohnt sich Kapitel 6: Mach aus Deinen besten Videos Anzeigen.
+
+# 4. Fünf Kanäle. Du brauchst zwei.
+
+Such Dir einen Hauptkanal und einen zweiten, auf dem dieselben Inhalte mitlaufen. Den Rest darfst Du ohne schlechtes Gewissen lassen.
+
+| Kanal | Das spricht dafür | Lass es, wenn … |
+|---|---|---|
+| Instagram | Man sieht, was Du machst. Auch stark, wenn Du Personal in der Region suchst. | niemand vor die Kamera will und es nichts zu zeigen gibt. |
+| LinkedIn | Du verkaufst an Unternehmen oder suchst Fachkräfte fürs Büro. | die Chefetage nicht unter eigenem Namen schreiben will. |
+| TikTok | Du willst Leute erreichen, die Dich nicht kennen, und jemand im Team hat Spaß an Video. | Du nur Werbespots hochladen willst. |
+| Facebook | Deine Kunden sind eher über 40 und wohnen in der Nähe. | Du allein mit unbezahlten Beiträgen wachsen willst. |
+| YouTube | Dein Angebot braucht Erklärung. Gute Videos werden über die Suche lange gefunden. | Du schnelle Ergebnisse brauchst. |
+
+**Und Google?** Dein Google Unternehmensprofil kostet nichts und wird gern vergessen. Prüf heute Öffnungszeiten und Fotos und beantworte die letzten fünf Bewertungen.
+
+# 5. Content: Acht Formate und wie Du Deine Themen findest
+
+Dir muss nicht jede Woche etwas Neues einfallen. Du brauchst Formate, die Du immer wieder füllst. Jedes hat eine Aufgabe.
+
+## Für Reichweite: Leute sollen Dich entdecken
+
+**1. Der Handgriff.** Eine Arbeit von Anfang bis Ende, fast ohne Worte.
+So geht's: Handy fest aufstellen, nah ran, den Originalton lassen.
+Erster Satz im Bild: „So kommt der Zopf in Form.“
+
+**2. Vorher, nachher.** Erst kurz das Ergebnis, dann der Weg dorthin.
+So geht's: Vorher und nachher von genau derselben Stelle filmen. Das Vorher vergisst man gern, also gleich am ersten Tag machen.
+Erster Satz: „Dieses Bad war vor zwei Wochen noch braun.“
+
+**3. Der Irrtum.** Ein Satz, den alle glauben, und was Du dazu sagst.
+So geht's: Satz in die Kamera sagen, kurze Pause, dann Deine Antwort mit Begründung.
+Erster Satz: „Mit Olivenöl darf man nicht braten. Stimmt das?“
+
+## Für Vertrauen: Leute sollen Dich kennenlernen
+
+**4. Die Kundenfrage.** Eine echte Frage, eine klare Antwort, höchstens eine Minute.
+So geht's: Nimm die Frage wörtlich so, wie der Kunde sie stellt. Trau Dich an Preise, zumindest an eine Spanne.
+Erster Satz: „Was kostet eine neue Haustür?“
+
+**5. Das Gesicht.** Jemand aus dem Team erzählt von seiner Arbeit.
+So geht's: Nicht auswendig lernen lassen. Stell Fragen neben der Kamera und schneide Deine Stimme raus.
+Erster Satz: „Eigentlich wollte ich nur ein Jahr bleiben.“
+
+**6. Hinter der Tür.** Zeig, was Kunden sonst nie sehen.
+So geht's: Begleite einen Ablauf, zum Beispiel die Stunde, bevor Ihr öffnet.
+Erster Satz: „Sieben Uhr, noch kein Gast da.“
+
+## Für Anfragen: Leute sollen sich melden
+
+**7. Der Kunde erzählt.** Was war das Problem, wie lief es, was ist heute anders?
+So geht's: Drei Fragen direkt bei der Übergabe stellen, solange die Freude frisch ist. Einwilligung nicht vergessen.
+Erster Satz: „Wir hatten vorher drei Angebote.“
+
+**8. Das Angebot.** Eine Leistung, ein Preisrahmen, ein nächster Schritt.
+So geht's: Sag genau, für wen es gedacht ist und was man jetzt tun soll.
+Erster Satz: „Du willst dieses Jahr noch eine neue Heizung?“
+
+**Unsere Startmischung für zehn Beiträge:** vier für Reichweite, vier für Vertrauen, zwei für Anfragen.
+
+## Jetzt Du: Vom leeren Blatt zu acht Beiträgen
+
+Nimm Dir 45 Minuten und jemanden dazu, der täglich mit Kunden spricht.
+
+**Schritt 1: Für wen machst Du das? (5 Minuten)**
+Denk an Deinen besten Kunden aus dem letzten Jahr. Wer war das? Was hat ihn vor dem Auftrag beschäftigt? Warum hat er sich für Dich entschieden? Wenn Du es nicht weißt, ruf ihn an und frag.
+
+**Schritt 2: Was wirst Du ständig gefragt? (10 Minuten)**
+Schreib zehn Fragen auf, wörtlich. Schau dafür in Deine letzten Mails, in Deine Google-Bewertungen und frag die Person am Telefon.
+
+**Schritt 3: Was sieht bei Dir sonst niemand? (10 Minuten)**
+Geh eine normale Woche durch und notiere fünf Szenen. Gut sind Momente, in denen etwas entsteht, kaputtgeht oder fertig wird.
+
+**Schritt 4: Themen und Formate kreuzen (15 Minuten)**
+Nimm eine Frage oder Szene und such Dir ein Format dazu. Aus einer Frage werden oft mehrere Beiträge. Beispiel „Was kostet eine Küche nach Maß?“:
+
+- als Kundenfrage: Die Chefin nennt eine Preisspanne und erklärt sie.
+- als Irrtum: „Maßküche ist immer teurer.“
+- als Handgriff: Eine Schublade wird eingepasst. Man sieht, wo das Geld steckt.
+- als Kunde erzählt: Warum sich ein Paar dafür entschieden hat.
+
+**Schritt 5: Aussortieren (5 Minuten)**
+Stell jeder Idee drei Fragen: Interessiert das Deinen besten Kunden aus Schritt 1? Kannst Du es diesen Monat drehen? Kann das nur Dein Betrieb so zeigen? Bei zwei Mal Ja kommt sie auf die Liste.
+
+## So kann das in Deiner Branche aussehen
+
+*Alle Beispiele sind erfunden.*
+
+| Betrieb | Frage oder Szene | Format | Erster Satz |
+|---|---|---|---|
+| Restaurant | „Ist die Pasta hausgemacht?“ | Der Handgriff | „30 Eier, jeden Morgen.“ |
+| Restaurant | Aufbau vor dem Samstagabend | Hinter der Tür | „In einer Stunde sind alle Tische voll.“ |
+| Handwerk | „Wie lange dauert ein neues Bad?“ | Die Kundenfrage | „Zwei Wochen, wenn vorher drei Dinge klar sind.“ |
+| Handwerk | Azubi baut sein erstes Teil allein | Das Gesicht | „Heute hilft ihm keiner.“ |
+| Industrie | Ein Bauteil, das jeder schon benutzt hat | Der Handgriff | „Das steckt in Deinem Auto.“ |
+| Industrie | „Liefert Ihr auch kleine Mengen?“ | Die Kundenfrage | „Ja, ab 50 Stück. Und so läuft das.“ |
+| Handel | „Welche Matratze passt zu mir?“ | Der Irrtum | „Hart ist gut für den Rücken?“ |
+| Handel | Neue Ware wird ausgepackt | Hinter der Tür | „Drei Paletten, und ich weiß nicht, wohin.“ |
+
+# 6. Performance Marketing: Werbung, die sich rechnet
+
+Performance Marketing heißt: Du bezahlst Anzeigen und weißt hinterher, was eine Anfrage gekostet hat. Eine Anzeige macht ein gutes Video größer. Ein schlechtes macht sie nur teurer.
+
+## Wann es sich lohnt und wann nicht
+
+**Gute Voraussetzungen:** Du hast freie Kapazität, weißt, was Du an einem Auftrag verdienst, und jemand ruft Anfragen am selben Tag zurück.
+
+**Warte noch, wenn** Dein Profil leer ist oder Deine Website auf dem Handy nicht funktioniert. Wer auf eine Anzeige klickt, schaut sich beides an.
+
+## Meta oder Google?
+
+- **Google Ads** erreichen Leute, die gerade suchen: „Rohrbruch Nürnberg“. Das passt, wenn der Bedarf dringend ist und Kunden wissen, wonach sie suchen.
+- **Anzeigen auf Instagram und Facebook** erreichen Leute, die noch nicht suchen. Das passt, wenn man Dein Angebot sehen muss, um es zu wollen, und wenn Du Personal suchst.
+
+## In vier Schritten zur Anzeige
+
+1. **Erst ohne Geld testen.** Poste Deine Videos ganz normal. Nach zwei bis vier Wochen siehst Du, welche zu Ende geschaut werden.
+2. **Die besten als Anzeige schalten.** Nimm zwei oder drei davon. Leg das Gebiet fest und wähl als Ziel Anfragen statt Aufrufe.
+3. **Den Weg kurz halten.** Ein Klick, eine Seite, ein kurzes Formular. Frag nur ab, was Du für den Rückruf brauchst.
+4. **In Ruhe messen.** Größere Änderungen starten bei Meta die Lernphase neu. Lass die Anzeige mindestens eine Woche laufen, bevor Du eingreifst.
+
+## Was darf eine Anfrage kosten?
+
+| | Beispiel | Bei Dir |
+|---|---|---|
+| Gewinn pro Auftrag | 800 € | |
+| So viele Anfragen brauchst Du für einen Auftrag | 5 | |
+| **Obergrenze pro Anfrage** (Gewinn geteilt durch Anfragen) | **160 €** | |
+| **Dein Ziel: ein Drittel davon** | **rund 53 €** | |
+
+Bei 160 Euro bleibt in diesem Beispiel nichts übrig. Bei 53 Euro behältst Du zwei Drittel vom Gewinn. Rechne Produktion und Betreuung ehrlich mit ein.
+
+**Was heißt das fürs Budget?** Willst Du vier neue Aufträge im Monat, brauchst Du 20 Anfragen. Bei 53 Euro sind das rund 1.060 Euro Werbebudget. Dem stehen 3.200 Euro Gewinn gegenüber. *Rechenbeispiel, keine Prognose.*
+
+## Fünf Begriffe, die Du kennen solltest
+
+- **Impression:** Die Anzeige wurde einmal angezeigt.
+- **CTR (Klickrate):** Wie viel Prozent davon geklickt wurden. Ist sie niedrig, liegt es meist am Video oder am Text.
+- **CPL (Kosten pro Lead):** Was Dich eine Anfrage kostet. Deine wichtigste Zahl.
+- **Conversion:** Jemand tut, was Du willst, zum Beispiel das Formular abschicken.
+- **Retargeting:** Anzeigen für Leute, die Dich schon gesehen haben.
+
+## Drei teure Fehler
+
+**„Beitrag bewerben“ ohne Ziel.** Der Knopf ist bequem, bringt aber oft nur Aufrufe und Likes. Stell im Werbeanzeigenmanager ein, dass Du Anfragen willst.
+
+**Nach drei Tagen abschalten.** So früh sagen die Zahlen wenig, weil die Anzeige noch lernt.
+
+**Zu spät zurückrufen.** Wer heute anfragt, fragt meist auch woanders. Sonst bezahlst Du die Anzeige und der Nächste bekommt den Auftrag.
+
+# 7. Mitarbeiter gewinnen
+
+Die meisten guten Leute haben schon einen Job. Sie lesen keine Stellenanzeigen, aber abends auf dem Sofa schauen sie Videos. Dort kannst Du sie erreichen.
+
+**Was Bewerber wirklich wissen wollen:** Wie ist der Chef? Wann ist Feierabend? Was verdiene ich? Mit wem arbeite ich? Beantworte das im Video, bevor sie fragen müssen.
+
+**Drei Videos für den Anfang**
+
+1. **Ein Tag mit …** Begleite jemanden aus dem Team von morgens bis Feierabend.
+2. **Der ehrliche Satz.** Frag drei Kollegen: „Was nervt hier manchmal?“ Wer das zeigt, dem glaubt man auch das Gute.
+3. **Die Stelle in 30 Sekunden.** Aufgabe, Arbeitszeit, Gehaltsspanne, Kontakt. Gesprochen vom künftigen Vorgesetzten.
+
+**Mach die Bewerbung leicht:** Name, Telefonnummer, drei Fragen. Den Lebenslauf kannst Du später anfordern. Und ruf innerhalb von 24 Stunden an.
+
+**Streich diese Sätze aus Deiner Anzeige:** „Wir sind ein dynamisches Team“, „Leistungsgerechte Vergütung“, „Obst und Getränke gratis“. Schreib stattdessen, was in Deinem Betrieb wirklich anders ist, zum Beispiel: „Freitag um 13 Uhr ist Schluss.“
+
+# 8. Zwei Beispiele aus der Praxis
+
+[OFFEN: Kunde 1 und Kunde 2, jeweils mit Freigabe]
+
+Aufbau pro Beispiel, so fragen wir es beim Kunden ab:
+
+1. Wie sah es vorher aus, möglichst mit Zahl?
+2. Was hattet Ihr schon probiert?
+3. Was haben wir gemacht, in drei Sätzen?
+4. Was kam heraus: Zeitraum, Anfragen oder Bewerbungen, Aufträge oder Einstellungen?
+5. Was hat nicht funktioniert? Das macht die Geschichte glaubwürdig.
+6. Ein Satz vom Kunden, wörtlich.
+
+*Kandidat: Wolff & Müller, Bauleiter in Stuttgart, 18 Tage, 36 qualifizierte Bewerber. Zahlen und Freigabe prüfen.*
+
+# 9. Dein Plan für die nächsten 30 Tage
+
+| Tag | Was Du machst |
+|---|---|
+| 1 | Selbsttest ausfüllen, Hauptkanal festlegen |
+| 2 | Profil aufräumen: Was, wo, Link, Impressum |
+| 3 | Arbeitsblatt aus Kapitel 5 ausfüllen |
+| 5 | Drehtag: So viele der acht Videos wie möglich. Kundenvideo und Vorher, nachher extra einplanen |
+| 6 bis 7 | Schneiden, Untertitel, Texte |
+| 8 | Beitrag 1: Der Handgriff |
+| 11 | Beitrag 2: Die Kundenfrage |
+| 15 | Beitrag 3: Vorher, nachher |
+| 18 | Beitrag 4: Das Gesicht |
+| 22 | Beitrag 5: Der Irrtum |
+| 24 | Beitrag 6: Hinter der Tür |
+| 26 | Beitrag 7: Der Kunde erzählt |
+| 28 | Beitrag 8: Das Angebot |
+| 30 | Auswerten: Von den zwei besten mehr machen, die zwei schwächsten streichen |
+
+# 10. Angebot und Rückseite
+
+## Für Neukunden
+
+**Wir schauen mal drüber. Kostenlos.**
+Schick uns Dein Profil. Du bekommst [INNERHALB VON X WERKTAGEN] eine kurze Videoantwort: was gut läuft, was Dich Anfragen kostet und was wir zuerst ändern würden. Du kannst das danach selbst umsetzen.
+[QR-CODE] [TELEFON] digital-bude.de
+
+## Für Bestandskunden
+
+**Lass uns über Dein nächstes Jahr reden.**
+45 Minuten: Was hat 2026 funktioniert, was lassen wir weg, was fehlt noch? Bring das ausgefüllte Arbeitsblatt mit.
+[TERMINLINK]
+
+**Wer sollte das auch lesen?** Leite das Heft weiter oder nenn uns nach Rücksprache jemanden, dem wir ein gedrucktes Exemplar schicken dürfen.
