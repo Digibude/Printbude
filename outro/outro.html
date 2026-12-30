@@ -1,0 +1,75 @@
+<!doctype html><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}svg{display:block}</style>
+<svg id="s" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+ <clipPath id="cD"><rect x="402.75" y="0" width="800" height="1200"/></clipPath>
+ <linearGradient id="g" gradientUnits="userSpaceOnUse"></linearGradient>
+ <!-- Lücken an den Überlappungen: Masken laufen synchron mit dem Strich -->
+ <mask id="mW" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="1200"><rect width="1200" height="1200" fill="#fff"/><path class="w" stroke="#000" stroke-width="56" fill="none"/></mask>
+ <mask id="mD" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="1200"><rect width="1200" height="1200" fill="#fff"/><path d="M700,300 A489,489 0 0 1 803,600" stroke="#000" stroke-width="58" fill="none"/></mask>
+</defs>
+<path id="teal" fill="#6B9694"/><path id="dark" fill="#212429"/>
+<path id="c1" fill="#6B9694"/><g id="b1" fill="#6B9694"></g>
+<g transform="rotate(180 540 960)"><path id="c2" fill="#6B9694"/><g id="b2" fill="#6B9694"></g></g>
+<g id="logo" fill="none" stroke="url(#g)" stroke-width="48.5">
+ <g mask="url(#mW)"><path id="stem" d="M427,1094 V112"/><g clip-path="url(#cD)"><path id="arc" d="M380,118.5 A489,489 0 0 1 380,1087.5"/></g></g>
+ <g mask="url(#mD)"><path class="w" stroke-width="44"/></g>
+ <path id="bs" stroke="none" fill="url(#g)" d="M726,99 L760,113 Q771,119 771,131 V400 L726,330 Z"/>
+ <path id="bar" d="M128,633 H243" stroke-width="42"/><rect id="barc" x="236" y="612" width="12" height="42" rx="5" fill="url(#g)" stroke="none"/>
+ <circle id="dot" cx="321.5" cy="633" r="24.5" fill="url(#g)" stroke="none"/>
+</g>
+<g id="word"><clipPath id="cn"><rect id="cnr" x="0" y="0" width="0" height="300"/></clipPath>
+<g clip-path="url(#cn)"><image id="name" href="name.png"/></g><image id="sub" href="sub.png"/></g>
+</svg>
+<script>
+const $=i=>document.getElementById(i), NS='http://www.w3.org/2000/svg';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), P=(t,a,d)=>cl((t-a)/d);
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, out=x=>1-Math.pow(1-x,4), back=x=>1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2);
+const VAR=new URLSearchParams(location.search).get('v')||'name';
+const W='M396,882 L354,882 A244,240.5 0 1 1 598,637 A242,243 0 1 0 840,387.5 Q808,387 782,394';
+document.querySelectorAll('.w').forEach(e=>e.setAttribute('d',W));
+// Verlauf aus dem Original gemessen
+{const k=[.11265,-.14873],c=23.37,n=k[0]**2+k[1]**2,p=q=>k.map(v=>v*(q-c)/n),a=p(-94),b=p(90),g=$('g');
+ g.setAttribute('x1',a[0]);g.setAttribute('y1',a[1]);g.setAttribute('x2',b[0]);g.setAttribute('y2',b[1]);
+ [[-94,133,54,71],[-39,131,59,73],[-20,127,72,79],[-2,125,83,89],[16,123,98,103],[35,119,124,125],[53,113,145,143],[71,109,161,158],[90,107,170,165]]
+ .forEach(([q,...c])=>{const s=document.createElementNS(NS,'stop');s.setAttribute('offset',(q+94)/184);s.setAttribute('stop-color',`rgb(${c})`);g.append(s)});}
+const draw=(e,p)=>{e.setAttribute('pathLength',1);e.setAttribute('stroke-dasharray','1 2');e.setAttribute('stroke-dashoffset',1-p);e.style.visibility=p>0?'visible':'hidden'};
+// Farbbahnen im 45°-System: u = Laufrichtung, v = quer. Lang/kurz im Wechsel, runde Köpfe wie auf der Karte.
+const R=Math.SQRT1_2, xy=(u,v)=>`${((u+v)*R).toFixed(2)},${((u-v)*R).toFixed(2)}`;
+function lanes(v0,ws,us){let v=v0,d=`M${xy(-1500,v)}`;
+ ws.forEach((w,i)=>{const r=w/2,lg=i%2==0; // lang: Kopf nach außen, kurz: Mulde nach innen
+  const u=lg?us[i]-r:us[i]+r; d+=`L${xy(u,v)}A${r},${r} 0 0 ${lg?0:1} ${xy(u,v+w)}`; v+=w});
+ return d+`L${xy(-1500,v)}Z`}
+// Vollflächiger Wisch
+const sw=[],sd=[];{let v=-1420,i=0;const a=[150,64,96,52,120,70,84,48];while(v<840||i%2==0){const w=a[i%8];sw.push(w);sd.push([.10,.0,.16,.05,.02,.12,.07,.18][(i*3)%8]);v+=w;i++}}
+const sweep=(t,t0,d)=>lanes(-1420,sw,sw.map((w,i)=>-300+3500*io(P(t,t0+sd[i],d))-(i%2?230:0)));
+// Eckmuster [Breite, Ziel-u]
+const C1=[[40,590],[30,440],[62,610],[34,330],[40,470],[30,300],[92,570],[40,210],[46,420],[30,120],[58,520],[36,170],[40,400],[30,230],[66,480],[34,300],[40,430],[30,340],[52,470]];
+const V1=-560, C2=C1.map(([w,u])=>[w,u-130]);
+const vm=i=>C1.slice(0,i).reduce((a,c)=>a+c[0],V1)+C1[i][0]/2;
+const pills=[[4,512,34,62],[8,464,38,80],[8,592,32,0],[10,566,36,0],[12,444,34,0],[16,474,34,34],[18,512,34,0]].map(([i,...r])=>[vm(i),...r]);
+function corner(id,g,C,off,t,t0){
+ $(id).setAttribute('d',lanes(V1,C.map(c=>c[0]),C.map((c,i)=>{const p=P(t,t0+((i*5)%7)*.035,.75);return -760+(c[1]+760)*(p>0?back(p):0)+(i%2?0:5*Math.sin(t*1.6+i))*p})));
+ g=$(g);if(!g.childNodes.length)pills.forEach(()=>g.append(document.createElementNS(NS,'path')));
+ pills.forEach(([v,u,w,l],i)=>{const p=P(t,t0+.28+i*.05,.6),e=p>0?back(p):0,uu=u-off-260*(1-e)+6*Math.sin(t*1.6+i)*p,q=g.childNodes[i];
+  q.setAttribute('d',`M${xy(uu,v)}L${xy(uu+l*e+.01,v)}`);q.setAttribute('stroke','#6B9694');q.setAttribute('stroke-linecap','round');q.setAttribute('stroke-width',w*cl(p*4))})}
+const LS=.62;
+window.render=t=>{
+ $('teal').setAttribute('d',sweep(t,0,.72));$('dark').setAttribute('d',sweep(t,.2,.72));
+ corner('c1','b1',C1,0,t,.62);corner('c2','b2',C2,130,t,.74);
+ const z=1+.018*P(t,1.9,2.6), cy=VAR=='icon'?900:800;
+ $('logo').setAttribute('transform',`translate(540 ${cy}) scale(${LS*z}) translate(-596 -604)`);
+ draw($('stem'),io(P(t,.85,.55)));draw($('arc'),io(P(t,1.1,.75)));
+ document.querySelectorAll('.w').forEach(e=>draw(e,io(P(t,.95,1.05))));
+ const b=out(P(t,1.45,.4));$('bs').setAttribute('transform',`translate(0 ${-90*(1-b)})`);$('bs').setAttribute('opacity',cl(b*1.3));
+ const q=out(P(t,1.6,.3));draw($('bar'),q);$('barc').setAttribute('opacity',q>.98?1:0);
+ const d=P(t,1.8,.4);$('dot').setAttribute('r',24.5*(d>0?Math.max(0,back(d)):0));
+ const w=$('word');w.style.display=VAR=='icon'?'none':'';
+ const nw=600,s=nw/1476;$('name').setAttribute('width',nw);$('sub').setAttribute('width',nw);
+ w.setAttribute('transform','translate(240 1200)');
+ $('cnr').setAttribute('width',620*io(P(t,1.85,.6)));
+ const e=out(P(t,2.2,.5));$('sub').setAttribute('y',204*s+14*(1-e));$('sub').setAttribute('opacity',e);
+};
+window.logoOnly=()=>{render(9);['teal','dark','c1','c2','b1','b2','word'].forEach(i=>$(i).style.display='none');$('logo').removeAttribute('transform');$('s').setAttribute('viewBox','0 0 1200 1200');$('s').setAttribute('width',1200);$('s').setAttribute('height',1200);document.body.style.background='#212429'};
+render(0);
+</script>
